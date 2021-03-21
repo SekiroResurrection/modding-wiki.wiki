@@ -16,7 +16,7 @@ Does not support `.dvdbnds` (the very large `.bhd`/`.bdt` pairs in the main game
 
 # ESD Tool
 
-Command line tool to decompile `.esd` talk scripts into structured python files.
+Command line tool to decompile `.esd` talk scripts into structured Python files.
 
 [Download](https://github.com/thefifthmatt/ESDLang/releases)
 
