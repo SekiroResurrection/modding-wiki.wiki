@@ -5,6 +5,7 @@
   * **Animations**
   * **Events**
   * **Strings**
+  * **Textures**
 * **Starter Guides**
 * **In-Depth Guides**
   * [**Event Scripting using DarkScript3**](https://github.com/SekiroResurrection/wiki/wiki/Event-Scripting-using-DarkScript3)
