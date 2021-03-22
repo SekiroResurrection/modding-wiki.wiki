@@ -1,4 +1,5 @@
-# UXM 
+# UXM* 
+### *This tool is obligatory if you'd like to access Sekiro files.
 
 Enables file modding by unpacking game archives and patching the executable to load loose files instead.
 
