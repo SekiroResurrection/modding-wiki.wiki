@@ -4,7 +4,7 @@
   * **Parameters**
   * **Animations**
   * **Events**
-  * **Strings**
+  * [**Strings**](https://github.com/SekiroResurrection/wiki/wiki/Strings)
   * **Textures**
 * **Starter Guides**
 * **In-Depth Guides**
