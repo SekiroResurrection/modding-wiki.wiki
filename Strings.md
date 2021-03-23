@@ -4,7 +4,7 @@ In order to access the strings of Sekiro, two requirements must be met.
 1. Unpack the Sekiro `.exe` with **UXM**.
 2. Have **Yabber** installed.
 
-**Download UXM and Yabber in the [Tools page](/wiki/tools).**
+➡ **Download UXM and Yabber in the [Tools page](/wiki/tools).**
 
 # Getting started
 Once Sekiro has been unpacked, your Sekiro game folder should contain several other folders, like `chr`, `cutscene`, `event`, `font`, and more.
@@ -52,3 +52,21 @@ The files themselves have Japanese filenames, so here's a table of all the relev
 | メニューその他  | DS3 leftover  |
 | インゲームメニュー  | DS3 leftover  |
 | ダイアログ  | DS3 leftover  |
+
+# Item files
+The files themselves have Japanese filenames, so here's a table of all the relevant ones.
+These files are very poorly organized.
+
+| Filename  | Type of content |
+| ------------- | ------------- |
+| NPC名  | NPC names  |
+| アイテムうんちく  | Ninjutsu  |
+| アイテム名  | Item names  |
+| アイテム説明  | Item descriptions  |
+| 戦技種別  | Descriptions for some skills  |
+| 武器うんちく  | Descriptions for some skills and prosthetics  |
+| 武器名  | Descriptions for some skills and prosthetics  |
+| 武器説明  | Descriptions for some skills and prosthetics  |
+| 防具説明  | Skins  |
+
+Everything else is either a leftover, or not important.
