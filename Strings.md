@@ -46,14 +46,6 @@ The files themselves have Japanese filenames, so here's a table of all the relev
 | 血文字  | Remnant templates  |
 | キーガイド  | Interface buttons  |
 
-| Filename  | Type of content |
-| ------------- | ------------- |
-| テキスト表示用タグ一覧 | DS3 leftover  |
-| 一行ヘルプ | DS3 leftover  |
-| メニュー共通テキスト  | DS3 leftover  |
-| メニューその他  | DS3 leftover  |
-| インゲームメニュー  | DS3 leftover  |
-| ダイアログ  | DS3 leftover  |
 
 # Item files
 The files themselves have Japanese filenames, so here's a table of all the relevant ones.
