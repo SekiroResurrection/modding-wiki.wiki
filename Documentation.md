@@ -18,7 +18,7 @@ These determine every action in the game. From changing the time of day, to ques
 # Strings
 As the name may suggest, these are all of the text files in the game. These include descriptions, prompts and character dialogues.
 
-**[Learn more about Strings](#todo)**
+**[Learn more about Strings](https://github.com/SekiroResurrection/wiki/wiki/Strings)**
 
 # Textures
 Pretty self-explanatory. These are all of the textures used in the game, including interface textures.
