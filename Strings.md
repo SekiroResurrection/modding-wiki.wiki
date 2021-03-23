@@ -11,25 +11,27 @@ Once Sekiro has been unpacked, your Sekiro game folder should contain several ot
 
 Among them, the one we want is the `msg` folder. This contains all of the text files in Sekiro.
 
-</image of all the msg folders>
+![Image of all of the String folders](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Strings/string_folders.png)
 
 Inside most of the folders, you'll find two `.msgbnd.dcx` files.
 
 In this documentation we'll be looking at the `engus` folder files.
 
-</image of the two msgbnd files>
+![Image of the two msgbnd.dcx folders inside the String folders](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Strings/string_msgbnd.png)
 
 # Accessing files
 *Yabber's README file contains an important and easy introduction to the software and its uses. We will not go over how to use Yabber in this documentation.*
 
 Use `Yabber` — not `Yabber.DCX` — to decompress the `.msgbnd.dcx` files. This will create a new folder of the decompressed file, containing more files.
 
-</image of the decompressed folder filled with fmg files>
+![Example of the decompressed files](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Strings/string_fmg_item.png)
 
 These files are in the `.fmg` format. Attempting to open them will result in an unreadable file, as they need to be decompressed.
 Use Yabber to decompress these files as well.
 
-This will give you an `.xml` file of the original `.fmg` file, which you can open in any text editor.
+This will give you a `.xml` file of the original `.fmg` file, which you can open in any text editor.
+
+![Example of a decompressed .fmg file that gives you a XML file instead](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Strings/string_fmg_xml.png)
 
 # Menu files
 The files themselves have Japanese filenames, so here's a table of all the relevant ones.
