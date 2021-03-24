@@ -37,7 +37,7 @@ This will give you a `.xml` file of the original `.fmg` file, which you can open
 The files themselves have Japanese filenames, so here's a table of all the relevant ones.
 
 | Filename  | Type of content |
-| ------------- | ------------- |
+| :------------- | :------------- |
 | 会話  | Dialogue  |
 | イベントテキスト  | Action labels & prompts  |
 | ローディングタイトル  | Loading screen titles  |
@@ -52,7 +52,7 @@ The files themselves have Japanese filenames, so here's a table of all the relev
 These files are very poorly organized.
 
 | Filename  | Type of content |
-| ------------- | ------------- |
+| :------------- | :------------- |
 | NPC名  | NPC names  |
 | アイテムうんちく  | Ninjutsu  |
 | アイテム名  | Item names  |
@@ -64,3 +64,5 @@ These files are very poorly organized.
 | 防具説明  | Skins  |
 
 Everything else is either a leftover, or not important.
+
+# Repacking strings
