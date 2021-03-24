@@ -4,7 +4,7 @@ In order to access the strings of Sekiro, two requirements must be met.
 1. Unpack the Sekiro `.exe` with **UXM**.
 2. Have **Yabber** installed.
 
-➡ **Download UXM and Yabber in the [Tools page](/wiki/tools).**
+➡ **Download UXM and Yabber in the [Tools page](https://github.com/SekiroResurrection/wiki/wiki/Tools).**
 
 # Getting started
 Once Sekiro has been unpacked, your Sekiro game folder should contain several other folders, like `chr`, `cutscene`, `event`, `font`, and more.
