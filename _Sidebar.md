@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/SekiroResurrection/wiki/wiki)
 * [**Tools**](https://github.com/SekiroResurrection/wiki/wiki/Tools)
 * [**Documentation**](https://github.com/SekiroResurrection/wiki/wiki/Documentation)
-  * **Parameters**
+  * [**Parameters**](https://github.com/SekiroResurrection/modding-wiki/wiki/Parameters)
   * **Animations**
   * **Events**
   * [**Strings**](https://github.com/SekiroResurrection/wiki/wiki/Strings)
