@@ -6,6 +6,7 @@
   * **Events**
   * [**Strings**](https://github.com/SekiroResurrection/wiki/wiki/Strings)
   * **Textures**
+  * **Sounds**
 * **Starter Guides**
 * **In-Depth Guides**
   * [**Event Scripting using DarkScript3**](https://github.com/SekiroResurrection/wiki/wiki/Event-Scripting-using-DarkScript3)
