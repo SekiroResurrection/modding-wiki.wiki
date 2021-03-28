@@ -3,7 +3,7 @@ Welcome to the documentation section. In this page we'll give you a quick rundow
 # Parameters
 These define every value or attribute in the game. These include damage, resistances, defenses, durations, quantities, entities, effects, hitboxes, and so much more.
 
-**[Learn more about Parameters](#todo)**
+**[Learn more about Parameters](https://github.com/SekiroResurrection/modding-wiki/wiki/Parameters)**
 
 # Animations
 Most specifically, character animations. Every character contains its own ID, and their animations can be viewed alongside every event within them (think of a dust particle when a character walks forward — that's included in the animation files).
@@ -24,5 +24,10 @@ As the name may suggest, these are all of the text files in the game. These incl
 Pretty self-explanatory. These are all of the textures used in the game, including interface textures.
 
 **[Learn more about Textures](#todo)**
+
+# Sounds
+Pretty self-explanatory. These are all of sound files in the game, including dialogue and sound effects.
+
+**[Learn more about Sounds](https://github.com/SekiroResurrection/modding-wiki/wiki/Sounds)**
 
 ---
