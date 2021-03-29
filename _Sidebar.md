@@ -6,6 +6,7 @@
   * **Events**
   * [**Strings**](https://github.com/SekiroResurrection/wiki/wiki/Strings)
   * **Textures**
+  * **Maps**
   * [**Sounds**](https://github.com/SekiroResurrection/modding-wiki/wiki/Sounds)
 * **Starter Guides**
 * **In-Depth Guides**
