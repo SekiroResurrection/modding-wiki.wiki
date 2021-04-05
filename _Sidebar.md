@@ -8,6 +8,7 @@
   * **Textures**
   * **Maps**
   * [**Sounds**](https://github.com/SekiroResurrection/modding-wiki/wiki/Sounds)
+  * [**Default Event Definitions in Sekiro 1.06**](https://github.com/SekiroResurrection/modding-wiki/wiki/Default-Events-Definitions-from-v1.06)
 * **Starter Guides**
 * **In-Depth Guides**
   * [**Event Scripting using DarkScript3**](https://github.com/SekiroResurrection/wiki/wiki/Event-Scripting-using-DarkScript3)
