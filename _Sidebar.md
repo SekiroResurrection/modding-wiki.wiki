@@ -2,8 +2,9 @@
 * [**Tools**](https://github.com/SekiroResurrection/wiki/wiki/Tools)
 * [**Documentation**](https://github.com/SekiroResurrection/wiki/wiki/Documentation)
   * [**Parameters**](https://github.com/SekiroResurrection/modding-wiki/wiki/Parameters)
-  * **Animations**
-  * **Events**
+  * [**Characters**](https://github.com/SekiroResurrection/modding-wiki/wiki/Characters)
+    * **Animations**
+  * [**Events**](https://github.com/SekiroResurrection/modding-wiki/wiki/Events)
   * [**Strings**](https://github.com/SekiroResurrection/wiki/wiki/Strings)
   * **Textures**
   * **Maps**
