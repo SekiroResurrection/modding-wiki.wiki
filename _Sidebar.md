@@ -4,7 +4,6 @@
   * [**Parameters**](https://github.com/SekiroResurrection/modding-wiki/wiki/Parameters)
   * [**Characters**](https://github.com/SekiroResurrection/modding-wiki/wiki/Characters)
     * **Animations**
-    * **Don't open the fucking .2010 file, Ed**
   * [**Events**](https://github.com/SekiroResurrection/modding-wiki/wiki/Events)
   * [**Strings**](https://github.com/SekiroResurrection/wiki/wiki/Strings)
   * **Textures**
