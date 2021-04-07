@@ -9,7 +9,7 @@
 * [**Character IDs**](#character-ids)
 
 # Setup
-In order to access the strings of Sekiro, two requirements must be met.
+In order to access the character files of Sekiro, two requirements must be met.
 
 1. Unpack the Sekiro `.exe` with **UXM**.
 2. Have **Yabber** installed.
