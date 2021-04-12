@@ -1,6 +1,15 @@
-# Setup
+# Table of Contents
+* [**Setup**](#setup)
+* [**Accessing files**](#setup)
+* [**Navigation**](#setup)
 
-Something!
+# Setup
+In order to access the parameter files of Sekiro, two requirements must be met.
+
+1. Unpack the Sekiro `.exe` with **UXM**.
+2. Have **Yapped** installed.
+
+➡ **Download UXM and Yapped in the [Tools page](https://github.com/SekiroResurrection/wiki/wiki/Tools).**
 
 # Navigation
 |     |     |     |     |     |     |     |     |     |     |
@@ -32,56 +41,45 @@ Something!
 
 | Category | Description |
 | :------- | :---------- |
-|[**CalcCorrectGraph**](#todo)|Description|
-|[**CameraParam**](#todo)|Description|
-|[**CameraSetParam**](#todo)|Description|
-|[**Ceremony**](#todo)|Description|
-|[**CharaInitParam**](#todo)|Description|
-|[**CharMakeMenuListItemParam**](#todo)|Description|
-|[**CharMakeMenuTopParam**](#todo)|Description|
-|[**ChrPhysicsHomingParam**](#todo)|Description|
-|[**ChrPhysicsVelocityChangeParam**](#todo)|Description|
-|[**ClearCountCorrectParam**](#todo)|Description|
-|[**CoolTimeParam**](#todo)|Description|
-|[**CultSettingParam**](#todo)|Description|
-|[**CutsceneParam**](#todo)|Description|
+|[**CalcCorrectGraph**](#todo)|Player stat calculations|
+|[**CameraParam**](#todo)|Camera configurations|
+|[**CameraSetParam**](#todo)|Defines an array of camera configurations|
+|[**Ceremony**](#todo)|Defines events that can change map appearance and enemy layouts|
+|[**CharaInitParam**](#todo)|Checks for player equipment|
+|[**ChrPhysicsHomingParam**](#todo)|Defines homing for character actions|
+|[**ChrPhysicsVelocityChangeParam**](#todo)|Defines the velocity of the homing|
+|[**ClearCountCorrectParam**](#todo)|NG+ calculations|
+|[**CutsceneParam**](#todo)|Cutscene sound parameters|
 
 # D
 
 | Category | Description |
 | :------- | :---------- |
-|[**DecalParam**](#todo)|Description|
-|[**DirectionCameraParam**](#todo)|Description|
+|[**DecalParam**](#todo)|Defines holes, blood, oil, etc|
+|[**DirectionCameraParam**](#todo)|Defines camera shake (May be unused)|
 
 # E
 
 | Category | Description |
 | :------- | :---------- |
-|[**EquipMtrlSetParam**](#todo)|Description|
-|[**EquipParamAccessory**](#todo)|Description|
-|[**EquipParamGoods**](#todo)|Description|
-|[**EquipParamProtector**](#todo)|Description|
-|[**EquipParamWeapon**](#todo)|Description|
+|[**EquipMtrlSetParam**](#todo)|Defines materials for player items and parts|
+|[**EquipParamGoods**](#todo)|Player items and consumables|
+|[**EquipParamProtector**](#todo)|Player armor parts & skins|
+|[**EquipParamWeapon**](#todo)|Unlocked prosthetics upgrades and skills|
 
 # F
 
 | Category | Description |
 | :------- | :---------- |
-|[**FaceGenParam**](#todo)|Description|
-|[**FaceParam**](#todo)|Description|
-|[**FaceRangeParam**](#todo)|Description|
-|[**FootSfxParam**](#todo)|Description|
+|[**FootSfxParam**](#todo)|Footstep sound effects|
 
 # G
 
 | Category | Description |
 | :------- | :---------- |
-|[**GameAreaParam**](#todo)|Description|
-|[**GameProgressParam**](#todo)|Description|
-|[**GameSystemParam**](#todo)|Description|
-|[**GraphicsParam**](#todo)|Description|
-|[**GrassLodRangeParam**](#todo)|Description|
-|[**GrassTypeParam**](#todo)|Description|
+|[**GameAreaParam**](#todo)|Boss arena and EXP rewards|
+|[**GrassLodRangeParam**](#todo)|Fidelity of grass based on distance|
+|[**GrassTypeParam**](#todo)|Different types of grass|
 
 # H
 
