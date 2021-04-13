@@ -4,8 +4,6 @@ Here we will attempt to discuss how to create a truly (_sorta_) random number ge
 
 To make things simple we will also being using a function directly available in the emedf file, since we cannot generate randomness _through_ the game in any other way. 
 
----
-
 ## Random Number Generator
 
 ### Important functions used 
