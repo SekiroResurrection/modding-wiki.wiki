@@ -1,5 +1,3 @@
-# Setting up a very simple random number generator
-
 A random number generator function can often be useful to bring variety in your world events. There are primarily two type of random number generators, pseudo random number generators and truly random number generators.
 
 Here we will attempt to discuss how to create a truly (_sorta_) random number generator between `0` and desired number `X-1`.
