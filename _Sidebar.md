@@ -13,4 +13,5 @@
 * **Starter Guides**
 * **In-Depth Guides**
   * [**Creating an event based counter for counting various in-game events**](https://github.com/SekiroResurrection/wiki/wiki/Event-Scripting-using-DarkScript3)
+  * [**Setting up a very simple random number function in emevd**](https://github.com/SekiroResurrection/modding-wiki/wiki/Setting-up-a-very-simple-random-number-function-in-emevd)
   
