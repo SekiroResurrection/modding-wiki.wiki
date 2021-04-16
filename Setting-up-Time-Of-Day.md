@@ -4,6 +4,8 @@ After the following changes are done, in your game, you will be able to change t
 
 This is strictly for screenshots only. Not to be used with normal game progression.
 
+Recommend NG+ for this, in fact any save that has not triggered night time in Ashina by visiting FountainHead palace. This does not work in reflections unfortunately. 
+
 ## Tools required
 
 1. DarkScript 3
