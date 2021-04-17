@@ -1,20 +1,31 @@
-A short how-to to setup Time of Day only for screenshots. It should ideally work in all regions, please let me know if it doesn't.
+A short tutorial on how to change the time of day functions, for screenshot purposes. It should, ideally, work in all regions — please let me know if it doesn't.
 
-After the following changes are done, in your game, you will be able to change the time of day everytime you drink a gourd.
+After the following changes are done in your game, you will be able to change the time of day ***every time you drink a gourd***.
 
-This is strictly for screenshots only. Not to be used with normal game progression.
+### This is strictly for screenshots only, not to be used with normal game progression.
 
-Recommend NG+ for this, in fact any save that has not triggered night time in Ashina by visiting FountainHead palace. This does not work in reflections unfortunately. 
+NG+ is recommended for this; in fact, any save that has not triggered night time in Ashina by visiting Fountainhead Palace. This does not work in Reflections, unfortunately. 
 
-## Tools required
+# Table of contents
+* [**Setup**](#setup)
+* [**Getting started**](#getting-started)
+* [**Returning to the normal game**](#returning-to-the-normal-game)
 
-1. DarkScript 3
 
-## How to
+# Setup
+In order to set up these scripts, these requirements must be met.
 
-1. Backup your common.emevd.dcx file present in mods/event/
-2. Open your common.emevd.dcx file in mods/event/ using DarkScript3
-3. Copy the following code at the end of all the `InitializeEvent` in event 0.
+1. Unpack the Sekiro `.exe` with **UXM**.
+2. Have **DarkScript 3** installed.
+
+➡ **Download UXM and DarkScript 3 in the [Tools page](https://github.com/SekiroResurrection/wiki/wiki/Tools).**
+
+# Getting started
+
+1. Backup your `common.emevd.dcx` file present in `mods`/`event`.
+2. Open your `common.emevd.dcx` file in `mods`/`event` using DarkScript3.
+3. Copy the following code at the end of all the `InitializeEvent` in event `0`.
+
    ```js
     InitializeEvent(0, 922, 923, 4, 10);
     InitializeEvent(0, 928, 923, 4, 10, 11, 0, 1100970);
@@ -24,7 +35,9 @@ Recommend NG+ for this, in fact any save that has not triggered night time in As
     InitializeEvent(0, 932, 923, 4, 10, 11, 0, 1100970);
     InitializeEvent(0, 933, 923, 4);
    ```
+
 4. Copy the following code to the end of the file
+
     ```js
     Event(922, Restart, function(X0_4, X4_4, X8_4) {
     IfCharacterHasSpEffect(MAIN, 10000, 3000, true, ComparisonType.Equal, 1);
@@ -77,8 +90,8 @@ Recommend NG+ for this, in fact any save that has not triggered night time in As
     });
     ```
 
-## Returning to normal game
+# Returning to the normal game
 
-1. Backup the edited common.emevd.dcx. 
+1. Backup the edited `common.emevd.dcx`.
 2. Restore the original file from the mod.
  
