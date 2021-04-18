@@ -5,10 +5,8 @@
 | Data4_2794926343 | Object file of the Sunken Valley bridge after Centipede Giraffe |
 | Data1_2223418164 | Supposedly empty GFX file, only containing a font and referencing no textures |
 |||
-| Data1_2197127894 | **Map thumbnail:** Hirata Estate |
-| Data1_2059875459 | **Map thumbnail:** Hirata Estate |
-| Data1_1110845365 | **Map thumbnail:** Ashina Depths |
-| Data1_2235279527 | **Map thumbnail:** Ashina Depths |
+| Data1_2197127894 <br /> Data1_2059875459 | **Map thumbnail:** Hirata Estate |
+| Data1_1110845365 <br /> Data1_2235279527 | **Map thumbnail:** Ashina Depths |
 |||
 | Data1_2922526865 <br /> Data1_3686568778 | **Gauntlets:** 'Locked' texture |
 | Data1_3455667649 <br /> Data1_4219709562 | **Boss thumbnail:** Demon of Hatred |
@@ -53,8 +51,8 @@
 | Data1_1191219901 | **Remnant Menu:** Read |
 | Data1_1913425875 | **Remnant Menu:** Written|
 | Data1_1699918720 | **Remnant Menu:** Unidentified|
-
-
+|||
+| Data3_0414309638 <br /> Data3_1674421025 <br /> Data3_2931328327 | General AI scripts |
 
 
 
