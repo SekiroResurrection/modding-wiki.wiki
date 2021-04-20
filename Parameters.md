@@ -21,8 +21,8 @@ In order to access the parameter files of Sekiro, two requirements must be met.
 
 | Category | Description |
 | :------- | :---------- |
-|[**ActionButtonParam**](#/SekiroResurrection/modding-wiki/wiki/ActionButtonParam)|Prompts & dialogs|
-|[**ActionGuideParam**](#/SekiroResurrection/modding-wiki/wiki/ActionGuideParam)|Contextual prompts, like hanging from ledges & resurrecting|
+|[**ActionButtonParam**](/SekiroResurrection/modding-wiki/wiki/ActionButtonParam)|Prompts & dialogs|
+|[**ActionGuideParam**](/SekiroResurrection/modding-wiki/wiki/ActionGuideParam)|Contextual prompts, like hanging from ledges & resurrecting|
 |[**ActionUnlockParam**](#todo)|Debugging actions|
 |[**AiSoundParam**](#todo)|How AI reacts to sound|
 |[**AtkParam_Npc**](#todo)|Attack definitions for NPCs|
