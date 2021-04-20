@@ -23,16 +23,16 @@ In order to access the parameter files of Sekiro, two requirements must be met.
 | :------- | :---------- |
 |[**ActionButtonParam**](/SekiroResurrection/modding-wiki/wiki/ActionButtonParam)|Prompts & dialogs|
 |[**ActionGuideParam**](/SekiroResurrection/modding-wiki/wiki/ActionGuideParam)|Contextual prompts, like hanging from ledges & resurrecting|
-|[**ActionUnlockParam**](#todo)|Debugging actions|
-|[**AiSoundParam**](#todo)|How AI reacts to sound|
-|[**AtkParam_Npc**](#todo)|Attack definitions for NPCs|
-|[**AtkParam_Pc**](#todo)|Attack definitions for the PC|
+|[**ActionUnlockParam**](#/SekiroResurrection/modding-wiki/wiki/ActionUnlockParam)|Debugging actions|
+|[**AiSoundParam**](/SekiroResurrection/modding-wiki/wiki/AiSoundParam)|How AI reacts to sound|
+|[**AtkParam_Npc**](/SekiroResurrection/modding-wiki/wiki/AtkParam_Npc)|Attack definitions for NPCs|
+|[**AtkParam_Pc**](/SekiroResurrection/modding-wiki/wiki/AtkParam_Pc)|Attack definitions for the PC|
 
 # B
 
 | Category | Description |
 | :------- | :---------- |
-|[**BehaviorParam**](#todo)|NPC behaviors|
+|[**BehaviorParam**](/SekiroResurrection/modding-wiki/wiki/BehaviorParam)|NPC behaviors|
 |[**BehaviorParam_PC**](#todo)|PC behaviors|
 |[**BonfireWarpParam**](#todo)|All warp locations|
 |[**Bullet**](#todo)|All projectiles|
