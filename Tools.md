@@ -1,30 +1,44 @@
-# UXM* 
-### *This tool is obligatory if you'd like to access Sekiro files.
+# UXM
+### This tool is obligatory if you'd like to access Sekiro files.
 
 Enables file modding by unpacking game archives and patching the executable to load loose files instead.
 
-[Download](https://github.com/JKAnderson/UXM/releases)
+➡ [**Download**](https://github.com/JKAnderson/UXM/releases)
+
+---
 
 # Yabber
-
 An unpacker/repacker for file formats. Supports `.bnd`, `.bhd`/`.bdt`, `.dcx`, `.fltparam`, `.fmg`, `.gparam`, `.luagnl`, `.luainfo`, and `.tpf`.
 
 In order to decompress Sekiro files you must copy `oo2core_6_win64.dll` from Sekiro into Yabber's `lib` folder.
 
 Does not support `.dvdbnds` (the very large `.bhd`/`.bdt` pairs in the main game directory)
 
-[Download](https://github.com/JKAnderson/Yabber/releases)
+➡ [**Download**](https://github.com/JKAnderson/Yabber/releases)
+
+# Yapped
+A program that reads `gameparam` files, which define values for everything in the game.
+
+➡ [**Download**](https://cdn.discordapp.com/attachments/529900741998149643/565330607698083871/Yapped_Beta_1.1.2.zip)
+
+An additional file is required to display the names of entries in Yapped.
+
+➡ [**Download**](https://cdn.discordapp.com/attachments/806667988383563827/817830872015044649/Sekiro_Translated_Row_Names.zip)
 
 # ESD Tool
-
 Command line tool to decompile `.esd` talk scripts into structured Python files.
 
-[Download](https://github.com/thefifthmatt/ESDLang/releases)
+➡ [**Download**](https://github.com/thefifthmatt/ESDLang/releases)
 
-# Event Scripting
-
+# DarkScript3
 Event scripting tool used to edit events file to control world events within the game.
 
-[Download](https://github.com/AinTunez/DarkScript3/releases)
+➡ [**Download**](https://github.com/AinTunez/DarkScript3/releases)
+
+# DSAnimStudio
+
+Character animation viewer and TAE editor. Used to edit animations events and properties.
+
+➡ [**Download**](https://github.com/Meowmaritus/DSAnimStudio/releases)
 
 ---
