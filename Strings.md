@@ -33,7 +33,7 @@ This will give you a `.xml` file of the original `.fmg` file, which you can open
 
 ![Example of a decompressed .fmg file that gives you a XML file instead](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Strings/string_fmg_xml.png)
 
-# Menu files
+## Menu files
 The files themselves have Japanese filenames, so here's a table of all the relevant ones.
 
 | Filename  | Type of content |
@@ -47,7 +47,7 @@ The files themselves have Japanese filenames, so here's a table of all the relev
 | キーガイド  | Interface buttons  |
 
 
-# Item files
+## Item files
 The files themselves have Japanese filenames, so here's a table of all the relevant ones.
 These files are very poorly organized.
 
@@ -64,5 +64,3 @@ These files are very poorly organized.
 | 防具説明  | Skins  |
 
 Everything else is either a leftover, or not important.
-
-# Repacking strings
