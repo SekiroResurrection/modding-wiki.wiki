@@ -69,8 +69,8 @@ Setting a random `speffect` on the player, when player uses the healing gourd.
 
 ``` js
 // Initialization placed in event 0
-    InitializeEvent(10000, 5568, 5569, 5570); // initializes random number generator
-    InitializeEvent(10001, 5568, 2, 3); // initializes random number clear function
+    InitializeCommonEvent(10000, 5568, 5569, 5570); // initializes random number generator
+    InitializeCommonEvent(10001, 5568, 2, 3); // initializes random number clear function
     SetEventFlag(5570, ON); // randomizes once in the beginning to set the random number to a non zero value as all flags are initialized to 0 for the very first time. 
 
 // Sets the random number trigger flag every time player used healing gourd
