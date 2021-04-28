@@ -5,6 +5,27 @@ Unknown
 ***
 
 <details><summary>
+<b>Parameters</b>
+</summary>
+ 
+
+|Name|Type|Value|Description|
+|:---|:---|:---|:---|
+|variationId|s32|0||
+|behaviorJudgeId|s32|0||
+|ezStateBehaviorType_old|u8|1||
+|refType|u8|0||
+|refId|s32|200||
+|sfxVariationId|s32|0||
+|stamina|s32|0||
+|mp|s32|0||
+|category|u8|11||
+|heroPoint|u8|0||
+
+
+
+</details>
+<details><summary>
 <b>Rows</b>
 </summary>
  
@@ -3006,28 +3027,6 @@ Unknown
 |274000985| c7400_Daughter of Medical Holy_Dummy Bullet_Dangerous Attack Prediction_Iai Connected from Repartitioning|
 |274000986| c7400_Daughter of Isei_Dummy bullet_Dangerous attack sign_Swallow from right-handed|
 |274000987| c7400_Daughter of Isei_Dummy bullet_Dangerous attack sign_Lower sword from left-handed|
-
-
-</details>
-
-<details><summary>
-<b>Parameters</b>
-</summary>
- 
-
-|Name|Type|Value|Description|
-|:---|:---|:---|:---|
-|variationId|s32|0||
-|behaviorJudgeId|s32|0||
-|ezStateBehaviorType_old|u8|1||
-|refType|u8|0||
-|refId|s32|200||
-|sfxVariationId|s32|0||
-|stamina|s32|0||
-|mp|s32|0||
-|category|u8|11||
-|heroPoint|u8|0||
-
 
 
 </details>
