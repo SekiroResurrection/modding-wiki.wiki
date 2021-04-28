@@ -4,6 +4,18 @@ This parameter defines contextual prompts, those you find when hanging from ledg
 
 ***
 
+</details>
+
+<details><summary>
+<b>Parameters</b>
+</summary>
+
+|Name|Type|Value|Description|
+| :--- | :--- | :--- | :--- |
+|GuideMessageId|s32|-1|ID used to assign strings|
+|Unk|u8|1|Unknown parameter|
+
+</details>
 <details><summary>
 <b>Rows</b>
 </summary>
@@ -28,15 +40,3 @@ This parameter defines contextual prompts, those you find when hanging from ledg
 |90| Resurrection|
 |91| die|
 
-</details>
-
-<details><summary>
-<b>Parameters</b>
-</summary>
-
-|Name|Type|Value|Description|
-| :--- | :--- | :--- | :--- |
-|GuideMessageId|s32|-1|ID used to assign strings|
-|Unk|u8|1|Unknown parameter|
-
-</details>
