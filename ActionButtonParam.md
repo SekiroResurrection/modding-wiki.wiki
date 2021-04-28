@@ -5,6 +5,44 @@ This parameter defines how action prompts work. This includes opening doors, pic
 ***
 
 <details><summary>
+<b>Parameters</b>
+</summary>
+ 
+
+|Name|Type|Value|Description|
+|:---|:---|:---|:---|
+|regionType|u8|0|Type of region for networking purposes. Unused in Sekiro|
+|dummyPoly1|s32|-1||
+|dummyPoly2|s32|-1||
+|Radius|f32|1.5|Radius of the prompt source.|
+|Angle|s32|180||
+|depth|f32|0||
+|width|f32|0||
+|height|f32|1||
+|baseHeightOffset|f32|-0.25|Height offset from the source / ground|
+|angleCheckType|u8|0||
+|AllowAngle|s32|90||
+|textBoxType|u8|0||
+|textId|s32|10010403|ID of the title of the prompt|
+|InvalidFlag|s32|-1||
+|grayoutFlag|s32|-1||
+|priority|s32|3|Defines if a prompt will be shown over another. Unused in Sekiro|
+|execInvalidTime|f32|3||
+|execButtonCircle|u8|1||
+|Radius2|f32|0||
+|Height2|f32|0||
+|BaseHeightOffset2|f32|0||
+|Radius3|f32|0||
+|Height3|f32|0||
+|BaseHeightOffset3|f32|0||
+|Unk1|f32|0|Unknown parameter|
+|Unk2|f32|0|Unknown parameter|
+|Unk3|f32|0|Unknown parameter|
+|Unk4|s32|-1|Unknown parameter|
+
+
+</details>
+<details><summary>
 <b>Rows</b>
 </summary>
  
@@ -316,41 +354,4 @@ This parameter defines how action prompts work. This includes opening doors, pic
 
 </details>
 
-<details><summary>
-<b>Parameters</b>
-</summary>
- 
 
-|Name|Type|Value|Description|
-|:---|:---|:---|:---|
-|regionType|u8|0|Type of region for networking purposes. Unused in Sekiro|
-|dummyPoly1|s32|-1||
-|dummyPoly2|s32|-1||
-|Radius|f32|1.5|Radius of the prompt source.|
-|Angle|s32|180||
-|depth|f32|0||
-|width|f32|0||
-|height|f32|1||
-|baseHeightOffset|f32|-0.25|Height offset from the source / ground|
-|angleCheckType|u8|0||
-|AllowAngle|s32|90||
-|textBoxType|u8|0||
-|textId|s32|10010403|ID of the title of the prompt|
-|InvalidFlag|s32|-1||
-|grayoutFlag|s32|-1||
-|priority|s32|3|Defines if a prompt will be shown over another. Unused in Sekiro|
-|execInvalidTime|f32|3||
-|execButtonCircle|u8|1||
-|Radius2|f32|0||
-|Height2|f32|0||
-|BaseHeightOffset2|f32|0||
-|Radius3|f32|0||
-|Height3|f32|0||
-|BaseHeightOffset3|f32|0||
-|Unk1|f32|0|Unknown parameter|
-|Unk2|f32|0|Unknown parameter|
-|Unk3|f32|0|Unknown parameter|
-|Unk4|s32|-1|Unknown parameter|
-
-
-</details>
