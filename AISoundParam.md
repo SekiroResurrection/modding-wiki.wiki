@@ -5,6 +5,23 @@ This parameter defines how NPCs react to sound.
 ***
 
 <details><summary>
+<b>Parameters</b>
+</summary>
+ 
+
+|Name|Type|Value|Description|
+|:---|:---|:---|:---|
+|Radius|f32|5|The distance in which a sound can be heard|
+|lifeFrame|f32|1|Duration of the AI trigger|
+|bSpEffectEnable [ON_OFF]|u8|0||
+|Type [AI_SOUND_RATE_TYPE]|u8|0||
+|fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]|u8|1|Defines what AI behaviors a sound can have. <br>1. Alerts all enemies.<br>4. Alerts the enemy you're locked into.|
+|InterestCategory|u8|0||
+|UseHitDamageTeam [ON_OFF]|u8|0||
+
+
+</details>
+<details><summary>
 <b>Rows</b>
 </summary>
  
@@ -106,20 +123,3 @@ This parameter defines how NPCs react to sound.
 
 </details>
 
-<details><summary>
-<b>Parameters</b>
-</summary>
- 
-
-|Name|Type|Value|Description|
-|:---|:---|:---|:---|
-|Radius|f32|5|The distance in which a sound can be heard|
-|lifeFrame|f32|1|Duration of the AI trigger|
-|bSpEffectEnable [ON_OFF]|u8|0||
-|Type [AI_SOUND_RATE_TYPE]|u8|0||
-|fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]|u8|1|Defines what AI behaviors a sound can have. <br>1. Alerts all enemies.<br>4. Alerts the enemy you're locked into.|
-|InterestCategory|u8|0||
-|UseHitDamageTeam [ON_OFF]|u8|0||
-
-
-</details>
