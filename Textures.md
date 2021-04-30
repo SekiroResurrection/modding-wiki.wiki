@@ -1,9 +1,3 @@
-# Table of Contents
-* [**Setup**](#setup)
-* [**Getting started**](#getting-started)
-* [**Accessing files**](#accessing-files)
-* [**Resources**](#resources)
-
 # Setup
 In order to access the texture files of Sekiro, several requirements must be met.
 
@@ -21,9 +15,15 @@ In order to access the texture files of Sekiro, several requirements must be met
 
 ➡ **Download [Paint.NET `.dds` plugin](https://github.com/0xC0000054/pdn-ddsfiletype-plus).**
 
-# Getting started
-
 # Accessing files
+
+| Category | What it contains |
+| :------- | :--------------- |
+| Menu textures | Description |
+|||
+| Character textures | Description |
+|||
+| Object textures | Description |
 
 # Resources
 
