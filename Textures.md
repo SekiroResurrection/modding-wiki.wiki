@@ -17,16 +17,12 @@ In order to access the texture files of Sekiro, several requirements must be met
 
 # Accessing files
 
+There are multiple texture categories, and they're all accessed differently. Click the shortcuts to view their specific guides.
+
 | Category | What it contains |
 | :------- | :--------------- |
-| Menu textures | Description |
+| [**Menu textures**](#todo) | Textures shown in menus and HUDs. This includes item icons, dialogs, fullscreen prompts & more.<br/><br/>*Thanks to Claude, one of our community members, you can view and download `.png` versions of Sekiro's `menu` files.*<br/><br/>➡ **[View menu textures](https://drive.google.com/drive/folders/1GB_KmBvKXP17l_U5uDdqtOJbOD8kBT_d?usp=sharing)**. |
 |||
-| Character textures | Description |
+| [**Character textures**](#todo) | Textures used for character models, including their weapons and accessories. |
 |||
-| Object textures | Description |
-
-# Resources
-
-*Thanks to Claude, one of our community members, you can get the `.png` versions of Sekiro's `menu` files. These contain HUD elements, item icons, UI textures and more.*
-
-➡ **Download all [menu textures](https://drive.google.com/drive/folders/1GB_KmBvKXP17l_U5uDdqtOJbOD8kBT_d?usp=sharing)**.
+| [**Object textures**](#todo) | Textures used for map objects. |
