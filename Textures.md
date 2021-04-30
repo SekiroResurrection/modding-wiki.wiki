@@ -21,8 +21,8 @@ There are multiple texture categories, and they're all accessed differently. Cli
 
 | Category | What it contains |
 | :------- | :--------------- |
-| [**Menu textures**](#todo) | Textures shown in menus and HUDs. This includes item icons, dialogs, fullscreen prompts & more.<br/><br/>*Thanks to Claude, one of our community members, you can view and download `.png` versions of Sekiro's `menu` files.*<br/><br/>➡ **[View menu textures](https://drive.google.com/drive/folders/1GB_KmBvKXP17l_U5uDdqtOJbOD8kBT_d?usp=sharing)**. |
+| [**Menu textures**](#todo) | Textures shown in menus and HUDs. This includes item icons, dialogs, fullscreen prompts & more.<br/><br/>*Thanks to Claude, one of our community members, you can view and download `.png` versions of Sekiro's `menu` files without having to go through the process of decompiling.*<br/><br/>➡ **[View menu textures](https://drive.google.com/drive/folders/1GB_KmBvKXP17l_U5uDdqtOJbOD8kBT_d?usp=sharing)**. |
 |||
 | [**Character textures**](#todo) | Textures used for character models, including their weapons and accessories. |
 |||
-| [**Object textures**](#todo) | Textures used for map objects. |
+| [**Object textures**](#todo) | Textures used for map objects and decals. |
