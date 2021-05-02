@@ -75,11 +75,6 @@ Note: `.tpf` files can be decompressed with Yabber as well, resulting in a folde
 
 Each file in the `chr` corresponds to a character or a character variant. [This list is taken from another repository](https://github.com/thefifthmatt/SoulsRandomizers/blob/master/dists/Names/ModelName.txt), but organized in a table for convenience.
 
-<details><summary>
-<b>Rows</b>
-</summary>
- 
-
 |Character ID|Character Name|
 |:---|:---|
 |c0000|Player|
@@ -190,7 +185,5 @@ Each file in the `chr` corresponds to a character or a character variant. [This 
 |o005390|Bird's Nest Treasure|
 |o005400|Underwater Chest|
 |o255300|Fountainhead Chest|
-
-</details>
 
 ***
