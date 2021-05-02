@@ -14,8 +14,8 @@ These files are already able to opened by DarkScript 3, so here's a table detail
 
 | Event file | Usage |
 | :--- | :--------------- |
-|common.emevd.dcx|Events that run on every map|
-|common_func.emevd.dcx|Event abstracts that work as a library|
+|common.emevd.dcx|Events that run all the time, regardless of area|
+|common_func.emevd.dcx|Event library that can be run in all `.emevd` files, with the exception of `common.emevd`|
 |m**10_00_00_00**.emevd.dcx|🗺 **Map:** Hirata Estate|
 |m**10_00_50_60**.emevd.dcx|⚔ **Boss:** Father Owl|
 |m**10_00_50_61**.emevd.dcx|⚔ **Boss:** Inner Father|
