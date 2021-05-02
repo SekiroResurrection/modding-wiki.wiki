@@ -44,7 +44,7 @@ Inside the `.tpf` files, you'll find a variety of `.dds` files. All containing t
 
 <details>
 <summary>
-<b>All texture files & their details</b>
+<b>All menu texture files & their details</b>
 </summary>
  
 
@@ -85,6 +85,8 @@ Character textures are found in the `texbnd` folders located within the main `ch
 Object textures are found in the `obj` folder.
 
 ![Object texture file structure](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Textures/obj_textures.png)
+
+<b>* These files are optional. Models can sometimes not contain textures of their own and instead reference materials already built into the game.</br>
 
 # Resources
 
