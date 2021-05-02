@@ -42,3 +42,11 @@ Character animation viewer and TAE editor. Used to edit animations events and pr
 ➡ [**Download**](https://github.com/Meowmaritus/DSAnimStudio/releases)
 
 ---
+
+# DSMapStudio
+
+Map editor, with several added QoL features like parameter and string viewers.
+
+➡ [**Download**](https://github.com/katalash/DSMapStudio/releases)
+
+---
