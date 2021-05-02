@@ -1,6 +1,6 @@
 # Table of Contents
 * [**Setup**](#setup)
-* [**Accessing files**](#setup)
+* [**Getting started**](#getting-started)
 * [**Navigation**](#setup)
 
 # Setup
@@ -10,6 +10,16 @@ In order to access the parameter files of Sekiro, two requirements must be met.
 2. Have **Yapped** installed.
 
 ➡ **Download UXM and Yapped in the [Tools page](https://github.com/SekiroResurrection/wiki/wiki/Tools).**
+
+# Getting started
+
+Parameter files are found in `gameparam` folder found inside the main `param` folder.
+
+![Parameter file structure](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Parameters/gameparam.png)
+
+These files can be opened, and edited, using Yapped. Yapped will automatically look for your `gameparam.parambnd.dcx` file based on your existing game directory.
+
+![A screenshot of Yapped with Sekiro's parameters](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Parameters/Yapped.png)
 
 # Navigation
 |     |     |     |     |     |     |     |     |     |     |
