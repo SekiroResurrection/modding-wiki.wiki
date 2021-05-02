@@ -31,13 +31,13 @@ Command line tool to decompile `.esd` talk scripts into structured Python files.
 ➡ [**Download**](https://github.com/thefifthmatt/ESDLang/releases)
 
 # DarkScript3
-Event scripting tool used to edit events file to control world events within the game.
+Event scripting tool used to edit events file to control world events within the game. Opens `emeved` files.
 
 ➡ [**Download**](https://github.com/AinTunez/DarkScript3/releases)
 
 # DSAnimStudio
 
-Character animation viewer and TAE editor. Used to edit animations events and properties.
+Character animation viewer and TAE editor. Used to edit animation events and properties. Opens `anibnd` files.
 
 ➡ [**Download**](https://github.com/Meowmaritus/DSAnimStudio/releases)
 
@@ -45,7 +45,7 @@ Character animation viewer and TAE editor. Used to edit animations events and pr
 
 # DSMapStudio
 
-Map editor, with several added QoL features like parameter and string viewers.
+Map editor, with several added QoL features like parameter and string viewers. Opens `mapbnd` files.
 
 ➡ [**Download**](https://github.com/katalash/DSMapStudio/releases)
 
