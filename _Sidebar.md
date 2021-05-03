@@ -4,6 +4,7 @@
   * **[[Parameters]]**
   * **[[Characters]]**
     * **[[Animations]]**
+  * **[[Models]]**
   * **[[Events]]**
   * **[[Strings]]**
   * **[[Textures]]**
