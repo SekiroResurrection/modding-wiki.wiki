@@ -50,3 +50,19 @@ Map editor, with several added QoL features like parameter and string viewers. O
 ➡ [**Download**](https://github.com/katalash/DSMapStudio/releases)
 
 ---
+
+# FLVER Editor
+
+Edits and imports `.flver` files, which are used for the models of objects, characters and items.
+
+➡ [**Download**](https://github.com/asasasasasbc/FLVER_Editor/releases)
+
+---
+
+# MTD Editor
+
+Edits material and texture parameters, used in models.
+
+➡ [**Download**](https://github.com/JKAnderson/MTD-Editor/releases)
+
+---
