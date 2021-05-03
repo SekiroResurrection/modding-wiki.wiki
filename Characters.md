@@ -55,7 +55,7 @@ Use `Yabber` — not `Yabber.DCX` — to decompress the `.dcx` files. This will 
 
 ***
 
-### `chrbnd`: Character files
+### `chrbnd`: Character models
 
 ![Image of CHRBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/chrbnd_yabber.png)
 
