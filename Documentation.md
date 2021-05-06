@@ -23,7 +23,7 @@ As the name may suggest, these are all of the text files in the game. These incl
 # Textures
 Pretty self-explanatory. These are all of the textures used in the game, including interface textures.
 
-**[Learn more about Textures](#todo)**
+**[Learn more about Textures](https://github.com/SekiroResurrection/wiki/wiki/Textures)**
 
 # Sounds
 Pretty self-explanatory. These are all of sound files in the game, including dialogue and sound effects.
