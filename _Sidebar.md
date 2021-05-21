@@ -6,6 +6,7 @@
     * **[[Animations]]**
   * **[[Models]]**
   * **[[Events]]**
+    * **[[Function Definitions]]**
   * **[[Strings]]**
   * **[[Textures]]**
   * **[[Maps]]**
