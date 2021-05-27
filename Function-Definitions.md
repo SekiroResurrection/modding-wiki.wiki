@@ -6,7 +6,7 @@
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ConditionState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ConditionState`](#LINK)**
 ```cpp
 2. IfParameterComparison(
 	enum <ConditionGroup> ResultConditionGroup
@@ -15,7 +15,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ConditionState`](#LINK)
 	int RightHandSide
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 # Condition - Timer
 ```cpp
 1. IfElapsedSeconds(
@@ -23,14 +23,14 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float TargetNumberOfSeconds
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 2. IfElapsedFrames(
 	enum <ConditionGroup> ResultConditionGroup
 	int TargetNumberOfFrames
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 3. IfRandomElapsedSeconds(
 	enum <ConditionGroup> ResultConditionGroup
@@ -38,7 +38,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	float TargetSecondsMax
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 4. IfRandomElapsedFrames(
 	enum <ConditionGroup> ResultConditionGroup
@@ -46,7 +46,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	int TargetFramesMax
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 # Condition - Event
 ```cpp
 1. IfEventFlag(
@@ -56,7 +56,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	int TargetEventFlagId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`OnOffChange`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`OnOffChange`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 2. IfBatchEventFlags(
 	enum <ConditionGroup> ResultConditionGroup
@@ -66,7 +66,7 @@ Definitions : [`ConditionGroup`](#LINK), [`OnOffChange`](#LINK), [`TargetEventFl
 	int EndingTargetEventFlagId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 3. IfInOutsideArea(
 	enum <ConditionGroup> ResultConditionGroup
@@ -76,7 +76,7 @@ Definitions : [`ConditionGroup`](#LINK), [`LogicalOperationType`](#LINK), [`Targ
 	int MinimumNumberOfTargets
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)**
 ```cpp
 4. IfEntityInOutsideRadiusOfEntity(
 	enum <ConditionGroup> ResultConditionGroup
@@ -87,7 +87,7 @@ Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)
 	int MinimumNumberOfTargets
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)**
 ```cpp
 5. IfPlayerHasDoesntHaveItem(
 	enum <ConditionGroup> ResultConditionGroup
@@ -96,7 +96,7 @@ Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)
 	enum <OwnershipState> DesiredPossessionState
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`OwnershipState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`OwnershipState`](#LINK)**
 ```cpp
 6. IfActionButtonOld(
 	enum <ConditionGroup> ResultConditionGroup
@@ -110,14 +110,14 @@ Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`OwnershipState`]
 	int PadId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)**
 ```cpp
 7. IfMultiplayerState(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <MultiplayerState> DesiredMultiplayerState
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`MultiplayerState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`MultiplayerState`](#LINK)**
 ```cpp
 8. IfAllPlayersInOutsideArea(
 	enum <ConditionGroup> ResultConditionGroup
@@ -125,7 +125,7 @@ Definitions : [`ConditionGroup`](#LINK), [`MultiplayerState`](#LINK)
 	int AreaEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)**
 ```cpp
 9. IfPlayerInOutMap(
 	enum <ConditionGroup> ResultConditionGroup
@@ -134,14 +134,14 @@ Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)
 	byte BlockId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 10. IfMultiplayerEvent(
 	enum <ConditionGroup> ResultConditionGroup
 	uint MultiplayerEventId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 11. IfCountEventFlags(
 	enum <ConditionGroup> ResultConditionGroup
@@ -152,7 +152,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	int CountThreshold
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`TargetEventFlagType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`TargetEventFlagType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 12. IfWorldTendency(
 	enum <ConditionGroup> ResultConditionGroup
@@ -161,7 +161,7 @@ Definitions : [`ConditionGroup`](#LINK), [`TargetEventFlagType`](#LINK), [`Compa
 	byte TendencyThreshold
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`TendencyType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`TendencyType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 13. IfEventValue(
 	enum <ConditionGroup> ResultConditionGroup
@@ -171,7 +171,7 @@ Definitions : [`ConditionGroup`](#LINK), [`TendencyType`](#LINK), [`ComparisonTy
 	uint ThresholdValue
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 14. IfActionButtonBossFog(
 	enum <ConditionGroup> ResultConditionGroup
@@ -185,14 +185,14 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	int PadId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)**
 ```cpp
 15. IfDroppedItemsInArea(
 	enum <ConditionGroup> ResultConditionGroup
 	int AreaEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 16. IfDroppedItem(
 	enum <ConditionGroup> ResultConditionGroup
@@ -200,7 +200,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	int ItemId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK)**
 ```cpp
 17. IfPlayerHasDoesntHaveItemIncludingBbox(
 	enum <ConditionGroup> ResultConditionGroup
@@ -209,7 +209,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK)
 	enum <OwnershipState> DesiredPossessionState
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`OwnershipState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`OwnershipState`](#LINK)**
 ```cpp
 18. IfGameCycle(
 	enum <ConditionGroup> ResultConditionGroup
@@ -217,7 +217,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`OwnershipState`]
 	byte CompletedGameCyclesThreshold
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 19. IfActionButtonLineSegment(
 	enum <ConditionGroup> ResultConditionGroup
@@ -232,7 +232,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	int LineSegmentDefinedByEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)**
 ```cpp
 20. IfActionButtonLineSegmentBossRoom(
 	enum <ConditionGroup> ResultConditionGroup
@@ -247,7 +247,7 @@ Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`Reaction
 	int LineSegmentDefinedByEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)**
 ```cpp
 21. IfCompareEventValues(
 	enum <ConditionGroup> ResultConditionGroup
@@ -258,21 +258,21 @@ Definitions : [`ConditionGroup`](#LINK), [`TargetEntityType`](#LINK), [`Reaction
 	byte RightSideNumberOfUsedFlagBits
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 22. IfOwnsDlc(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <Bool> OwnsDlc
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 23. IfOnlineMode(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <Bool> OnlineMode
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 24. IfDamageType(
 	enum <ConditionGroup> ResultConditionGroup
@@ -281,7 +281,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
 	enum <DamageType> DamageType
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`DamageType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`DamageType`](#LINK)**
 ```cpp
 25. IfActionButton(
 	enum <ConditionGroup> ResultConditionGroup
@@ -289,14 +289,14 @@ Definitions : [`ConditionGroup`](#LINK), [`DamageType`](#LINK)
 	int TargetEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 26. IfPlayerIsNotInOwnWorldExcludesArena(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <Bool> IsNotIn
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 27. IfMapCeremonyState(
 	enum <ConditionGroup> ResultConditionGroup
@@ -306,27 +306,27 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
 	ushort CeremonyId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`DisabledEnabled`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`DisabledEnabled`](#LINK)**
 ```cpp
 28. IfMultiplayerNetworkPenalized(
 	enum <ConditionGroup> ResultConditionGroup
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 29. IfPlayerGender(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <Gender> Gender
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Gender`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Gender`](#LINK)**
 ```cpp
 30. IfOngoingCutsceneFinished(
 	enum <ConditionGroup> ResultConditionGroup
 	int CutsceneId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 31. IfPlayerHasItemEquipped(
 	enum <ConditionGroup> ResultConditionGroup
@@ -335,14 +335,14 @@ Definitions : [`ConditionGroup`](#LINK)
 	enum <Bool> HasEquipped
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ItemType`](#LINK), [`Bool`](#LINK)**
 ```cpp
 32. IfSteamDisconnected(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <Bool> Disconnected
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 33. IfFriendlyPhantomCountComparison(
 	enum <ConditionGroup> ResultConditionGroup
@@ -351,7 +351,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
 	int TargetCount
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 # Condition - Character
 ```cpp
 1. IfCharacterDeadAlive(
@@ -362,7 +362,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`DeathState`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`DeathState`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 2. IfCharacterDamagedBy(
 	enum <ConditionGroup> ResultConditionGroup
@@ -370,7 +370,7 @@ Definitions : [`ConditionGroup`](#LINK), [`DeathState`](#LINK), [`ComparisonType
 	int AttackerEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 3. IfCharacterHpRatio(
 	enum <ConditionGroup> ResultConditionGroup
@@ -381,7 +381,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 4. IfCharacterType(
 	enum <ConditionGroup> ResultConditionGroup
@@ -391,7 +391,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`TargetType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`TargetType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 5. IfCharacterTargetedBy(
 	enum <ConditionGroup> ResultConditionGroup
@@ -402,7 +402,7 @@ Definitions : [`ConditionGroup`](#LINK), [`TargetType`](#LINK), [`ComparisonType
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 6. IfCharacterHasSpeffect(
 	enum <ConditionGroup> ResultConditionGroup
@@ -413,7 +413,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 7. IfNpcPartHp(
 	enum <ConditionGroup> ResultConditionGroup
@@ -423,7 +423,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	enum <ComparisonType> ComparisonType
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 8. IfCharacterBackreadStatus(
 	enum <ConditionGroup> ResultConditionGroup
@@ -433,7 +433,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 9. IfCharacterHasEventMessage(
 	enum <ConditionGroup> ResultConditionGroup
@@ -444,7 +444,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 10. IfCharacterAiState(
 	enum <ConditionGroup> ResultConditionGroup
@@ -454,28 +454,28 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`AiStateType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`AiStateType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 11. IfPlayerUsingSkullLantern(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <Bool> UsingSkullLantern
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 12. IfPlayersClass(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <ClassType> ClassType
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ClassType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ClassType`](#LINK)**
 ```cpp
 13. IfPlayersCovenant(
 	enum <ConditionGroup> ResultConditionGroup
 	byte CovenantIndex
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 14. IfPlayersSoulLevel(
 	enum <ConditionGroup> ResultConditionGroup
@@ -483,7 +483,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	uint TargetSoulLevel
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 15. IfCharacterHpValue(
 	enum <ConditionGroup> ResultConditionGroup
@@ -494,7 +494,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 16. IfCharacterDrawgroupState(
 	enum <ConditionGroup> ResultConditionGroup
@@ -504,7 +504,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 17. IfCharacterHpRatioNew(
 	enum <ConditionGroup> ResultConditionGroup
@@ -515,7 +515,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 18. IfCharacterHasEventMessageNew(
 	enum <ConditionGroup> ResultConditionGroup
@@ -526,7 +526,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 19. IfCharacterAiStateNew(
 	enum <ConditionGroup> ResultConditionGroup
@@ -536,7 +536,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`AiStateType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`AiStateType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 20. IfPlayerRemainingYoelLevelCount(
 	enum <ConditionGroup> ResultConditionGroup
@@ -544,7 +544,7 @@ Definitions : [`ConditionGroup`](#LINK), [`AiStateType`](#LINK), [`ComparisonTyp
 	int TargetLevelCount
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 21. IfCharacterInvadeType(
 	enum <ConditionGroup> ResultConditionGroup
@@ -554,7 +554,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 22. IfPlayerSenComparison(
 	enum <ConditionGroup> ResultConditionGroup
@@ -562,14 +562,14 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	uint TargetAmount
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 23. IfPlayerSwimState(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <SwimState> SwimState
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`SwimState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`SwimState`](#LINK)**
 ```cpp
 24. IfActionBit(
 	enum <ConditionGroup> ResultConditionGroup
@@ -577,7 +577,7 @@ Definitions : [`ConditionGroup`](#LINK), [`SwimState`](#LINK)
 	enum <Bool> BitSet
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 25. IfPlayerLockedOn(
 	enum <ConditionGroup> ResultConditionGroup
@@ -585,7 +585,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
 	enum <Bool> LockedOn
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 ```cpp
 26. IfNumberOfCharacterHealthBars(
 	enum <ConditionGroup> ResultConditionGroup
@@ -596,7 +596,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 27. IfNumberOfCharacterHealthBarsOther(
 	enum <ConditionGroup> ResultConditionGroup
@@ -607,7 +607,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 28. IfCharacterPostureRatio(
 	enum <ConditionGroup> ResultConditionGroup
@@ -618,7 +618,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 29. IfCharacterInViewRange(
 	enum <ConditionGroup> ResultConditionGroup
@@ -630,14 +630,14 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	enum <InsideOutsideState> DesiredState
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`InsideOutsideState`](#LINK)**
 ```cpp
 30. IfPlayerActionsEnabled(
 	enum <ConditionGroup> ResultConditionGroup
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`DisabledEnabled`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`DisabledEnabled`](#LINK)**
 ```cpp
 31. IfEntityLoaded(
 	enum <ConditionGroup> ResultConditionGroup
@@ -647,7 +647,7 @@ Definitions : [`ConditionGroup`](#LINK), [`DisabledEnabled`](#LINK)
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 # Condition - Object
 ```cpp
 1. IfObjectDestroyed(
@@ -658,7 +658,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`DestructionState`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`DestructionState`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 2. IfObjectHitBy(
 	enum <ConditionGroup> ResultConditionGroup
@@ -666,14 +666,14 @@ Definitions : [`ConditionGroup`](#LINK), [`DestructionState`](#LINK), [`Comparis
 	int AttackerEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 3. IfObjactEventFlag(
 	enum <ConditionGroup> ResultConditionGroup
 	int ObjactEventFlag
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 4. IfObjectHp(
 	enum <ConditionGroup> ResultConditionGroup
@@ -684,7 +684,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 5. IfObjectBurnState(
 	enum <ConditionGroup> ResultConditionGroup
@@ -695,7 +695,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 6. IfObjectBackread(
 	enum <ConditionGroup> ResultConditionGroup
@@ -705,7 +705,7 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 7. IfObjectBackreadUnknown511(
 	enum <ConditionGroup> ResultConditionGroup
@@ -715,7 +715,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 8. IfObjectAnimationEnded(
 	enum <ConditionGroup> ResultConditionGroup
@@ -725,7 +725,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LI
 	float NumberOfTargetCharacters
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)**
 # Condition - Hit
 ```cpp
 1. IfPlayerMovingOnHit(
@@ -733,28 +733,28 @@ Definitions : [`ConditionGroup`](#LINK), [`ComparisonType`](#LINK)
 	int HitEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 2. IfPlayerAttackingOnHit(
 	enum <ConditionGroup> ResultConditionGroup
 	int HitEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 3. IfPlayerStandingOnHit(
 	enum <ConditionGroup> ResultConditionGroup
 	int HitEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 4. IfHitLoaded(
 	enum <ConditionGroup> ResultConditionGroup
 	int HitEntityId
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 # Condition - Map
 ```cpp
 1. IfMapAlertMusicState(
@@ -763,25 +763,25 @@ Definitions : [`ConditionGroup`](#LINK)
 	enum <Bool> Playing
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`MusicStateType`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`MusicStateType`](#LINK), [`Bool`](#LINK)**
 ```cpp
 2. IfMusicTransitioningBetweenMaps(
 	enum <ConditionGroup> ResultConditionGroup
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 3. IfPlayerHasChangedMap(
 	enum <ConditionGroup> ResultConditionGroup
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 ```cpp
 4. IfGameIsLoading(
 	enum <ConditionGroup> ResultConditionGroup
 )
 ```
-Definitions : [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK)**
 # Condition - Advanced
 ```cpp
 1. IfPlayerIsLookingAtEntity(
@@ -793,7 +793,7 @@ Definitions : [`ConditionGroup`](#LINK)
 	int Angle
 )
 ```
-Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
+**Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)**
 # Control Flow - System
 ```cpp
 1. WaitForConditionGroupState(
@@ -801,7 +801,7 @@ Definitions : [`ConditionGroup`](#LINK), [`Bool`](#LINK)
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)**
 ```cpp
 2. SkipIfConditionGroupStateUncompiled(
 	byte NumberOfSkippedLines
@@ -809,7 +809,7 @@ Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)**
 ```cpp
 3. EndIfConditionGroupStateUncompiled(
 	enum <EventEndType> ExecutionEndType
@@ -817,7 +817,7 @@ Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)**
 ```cpp
 4. SkipUnconditionally(
 	byte NumberOfSkippedLines
@@ -828,7 +828,7 @@ Definitions : [`EventEndType`](#LINK), [`ConditionState`](#LINK), [`ConditionGro
 	enum <EventEndType> ExecutionEndType
 )
 ```
-Definitions : [`EventEndType`](#LINK)
+**Definitions : [`EventEndType`](#LINK)**
 ```cpp
 6. SkipIfComparison(
 	byte NumberOfSkippedLines
@@ -837,7 +837,7 @@ Definitions : [`EventEndType`](#LINK)
 	int RightHandSide
 )
 ```
-Definitions : [`ComparisonType`](#LINK)
+**Definitions : [`ComparisonType`](#LINK)**
 ```cpp
 7. EndIfComparison(
 	enum <EventEndType> ExecutionEndType
@@ -846,7 +846,7 @@ Definitions : [`ComparisonType`](#LINK)
 	int RightHandSide
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 8. SkipIfConditionGroupStateCompiled(
 	byte NumberOfSkippedLines
@@ -854,7 +854,7 @@ Definitions : [`EventEndType`](#LINK), [`ComparisonType`](#LINK)
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
+**Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)**
 ```cpp
 9. EndIfConditionGroupStateCompiled(
 	enum <EventEndType> ExecutionEndType
@@ -862,7 +862,7 @@ Definitions : [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)**
 ```cpp
 10. WaitForNetworkApproval(
 	float TimeoutS
@@ -875,13 +875,13 @@ Definitions : [`EventEndType`](#LINK), [`ConditionState`](#LINK), [`ConditionGro
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`Label`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
+**Definitions : [`Label`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)**
 ```cpp
 12. GotoUnconditionally(
 	enum <Label> Label
 )
 ```
-Definitions : [`Label`](#LINK)
+**Definitions : [`Label`](#LINK)**
 ```cpp
 13. GotoIfComparison(
 	enum <Label> Label
@@ -890,7 +890,7 @@ Definitions : [`Label`](#LINK)
 	int RightHandSide
 )
 ```
-Definitions : [`Label`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`Label`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 14. GotoIfConditionGroupStateCompiled(
 	enum <Label> Label
@@ -898,7 +898,7 @@ Definitions : [`Label`](#LINK), [`ComparisonType`](#LINK)
 	enum <ConditionGroup> TargetConditionGroup
 )
 ```
-Definitions : [`Label`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)
+**Definitions : [`Label`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#LINK)**
 # Control Flow - Timer
 ```cpp
 1. WaitFixedTimeSeconds(
@@ -928,7 +928,7 @@ Definitions : [`Label`](#LINK), [`ConditionState`](#LINK), [`ConditionGroup`](#L
 	enum <Bool> IsSecondHalf
 )
 ```
-Definitions : [`HollowArenaMatchType`](#LINK), [`Bool`](#LINK)
+**Definitions : [`HollowArenaMatchType`](#LINK), [`Bool`](#LINK)**
 # Control Flow - Event
 ```cpp
 1. WaitForEventFlag(
@@ -937,7 +937,7 @@ Definitions : [`HollowArenaMatchType`](#LINK), [`Bool`](#LINK)
 	int TargetEventFlagId
 )
 ```
-Definitions : [`OnOffChange`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`OnOffChange`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 2. SkipIfEventFlag(
 	byte NumberOfSkippedLines
@@ -946,7 +946,7 @@ Definitions : [`OnOffChange`](#LINK), [`TargetEventFlagType`](#LINK)
 	int TargetEventFlagId
 )
 ```
-Definitions : [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 3. EndIfEventFlag(
 	enum <EventEndType> ExecutionEndType
@@ -955,7 +955,7 @@ Definitions : [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)
 	int TargetEventFlagId
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 4. SkipIfBatchEventFlags(
 	byte NumberOfSkippedLines
@@ -965,7 +965,7 @@ Definitions : [`EventEndType`](#LINK), [`OnOff`](#LINK), [`TargetEventFlagType`]
 	int EndingTargetEventFlagId
 )
 ```
-Definitions : [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 5. EndIfBatchEventFlags(
 	enum <EventEndType> ExecutionEndType
@@ -975,21 +975,21 @@ Definitions : [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)
 	int EndingTargetEventFlagId
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 6. SkipIfMultiplayerState(
 	byte NumberOfSkippedLines
 	enum <MultiplayerState> DesiredMultiplayerState
 )
 ```
-Definitions : [`MultiplayerState`](#LINK)
+**Definitions : [`MultiplayerState`](#LINK)**
 ```cpp
 7. EndIfMultiplayerState(
 	enum <EventEndType> ExecutionEndType
 	enum <MultiplayerState> DesiredMultiplayerState
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`MultiplayerState`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`MultiplayerState`](#LINK)**
 ```cpp
 8. SkipIfPlayerInOutMap(
 	byte NumberOfSkippedLines
@@ -998,7 +998,7 @@ Definitions : [`EventEndType`](#LINK), [`MultiplayerState`](#LINK)
 	byte BlockId
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 9. EndIfPlayerInOutMap(
 	enum <EventEndType> ExecutionEndType
@@ -1007,7 +1007,7 @@ Definitions : [`Bool`](#LINK)
 	byte BlockId
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK)**
 ```cpp
 10. SkipIfNumberOfCoOpClients(
 	byte NumberOfSkippedLines
@@ -1015,7 +1015,7 @@ Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK)
 	byte TargetNumberOfClients
 )
 ```
-Definitions : [`ComparisonType`](#LINK)
+**Definitions : [`ComparisonType`](#LINK)**
 ```cpp
 11. EndIfNumberOfCoOpClients(
 	enum <EventEndType> ExecutionEndType
@@ -1023,7 +1023,7 @@ Definitions : [`ComparisonType`](#LINK)
 	byte TargetNumberOfClients
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 12. GotoIfCharacterHasSpeffect(
 	enum <Label> Label
@@ -1034,21 +1034,21 @@ Definitions : [`EventEndType`](#LINK), [`ComparisonType`](#LINK)
 	int NumberOfTargetCharacters
 )
 ```
-Definitions : [`Label`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`Label`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 13. GotoIfPlayerIsNotInOwnWorldExcludesArena(
 	enum <Label> Label
 	enum <Bool> IsNotIn
 )
 ```
-Definitions : [`Label`](#LINK), [`Bool`](#LINK)
+**Definitions : [`Label`](#LINK), [`Bool`](#LINK)**
 ```cpp
 14. EndIfPlayerIsNotInOwnWorldExcludesArena(
 	enum <EventEndType> ExecutionEndType
 	enum <Bool> IsNotIn
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK)**
 ```cpp
 15. SkipIfNumberOfClientsOfType(
 	byte NumberOfSkippedLines
@@ -1057,7 +1057,7 @@ Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK)
 	byte TargetNumberOfClients
 )
 ```
-Definitions : [`ClientType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`ClientType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 16. GotoIfNumberOfClientsOfType(
 	enum <Label> Label
@@ -1066,7 +1066,7 @@ Definitions : [`ClientType`](#LINK), [`ComparisonType`](#LINK)
 	byte TargetNumberOfClients
 )
 ```
-Definitions : [`Label`](#LINK), [`ClientType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`Label`](#LINK), [`ClientType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 17. EndIfNumberOfClientsOfType(
 	enum <EventEndType> ExecutionEndType
@@ -1075,7 +1075,7 @@ Definitions : [`Label`](#LINK), [`ClientType`](#LINK), [`ComparisonType`](#LINK)
 	byte TargetNumberOfClients
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`ClientType`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`ClientType`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 18. GotoIfEventFlag(
 	enum <Label> Label
@@ -1084,7 +1084,7 @@ Definitions : [`EventEndType`](#LINK), [`ClientType`](#LINK), [`ComparisonType`]
 	int TargetEventFlagId
 )
 ```
-Definitions : [`Label`](#LINK), [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`Label`](#LINK), [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 19. GotoIfBatchEventFlags(
 	enum <Label> Label
@@ -1094,14 +1094,14 @@ Definitions : [`Label`](#LINK), [`OnOff`](#LINK), [`TargetEventFlagType`](#LINK)
 	int EndingTargetEventFlagId
 )
 ```
-Definitions : [`Label`](#LINK), [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)
+**Definitions : [`Label`](#LINK), [`LogicalOperationType`](#LINK), [`TargetEventFlagType`](#LINK)**
 ```cpp
 20. GotoIfMultiplayerState(
 	enum <Label> Label
 	enum <MultiplayerState> DesiredMultiplayerState
 )
 ```
-Definitions : [`Label`](#LINK), [`MultiplayerState`](#LINK)
+**Definitions : [`Label`](#LINK), [`MultiplayerState`](#LINK)**
 ```cpp
 21. GotoIfPlayerInOutMap(
 	enum <Label> Label
@@ -1110,7 +1110,7 @@ Definitions : [`Label`](#LINK), [`MultiplayerState`](#LINK)
 	byte BlockId
 )
 ```
-Definitions : [`Label`](#LINK), [`Bool`](#LINK)
+**Definitions : [`Label`](#LINK), [`Bool`](#LINK)**
 ```cpp
 22. GotoIfNumberOfCoOpClients(
 	enum <Label> Label
@@ -1118,7 +1118,7 @@ Definitions : [`Label`](#LINK), [`Bool`](#LINK)
 	byte TargetNumberOfClients
 )
 ```
-Definitions : [`Label`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`Label`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 23. EndIfCharacterHasSpeffect(
 	enum <EventEndType> ExecutionEndType
@@ -1129,7 +1129,7 @@ Definitions : [`Label`](#LINK), [`ComparisonType`](#LINK)
 	int NumberOfTargetCharacters
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 24. SkipIfCharacterHasSpeffect(
 	byte NumberOfSkippedLines
@@ -1140,7 +1140,7 @@ Definitions : [`EventEndType`](#LINK), [`Bool`](#LINK), [`ComparisonType`](#LINK
 	int NumberOfTargetCharacters
 )
 ```
-Definitions : [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 25. GotoIfPlayerInOutsideArea(
 	enum <Label> Label
@@ -1150,7 +1150,7 @@ Definitions : [`Bool`](#LINK), [`ComparisonType`](#LINK)
 	int NumberOfTargetCharacters
 )
 ```
-Definitions : [`Label`](#LINK), [`InsideOutsideState`](#LINK)
+**Definitions : [`Label`](#LINK), [`InsideOutsideState`](#LINK)**
 ```cpp
 26. EndIfPlayerInOutsideArea(
 	enum <EventEndType> ExecutionEndType
@@ -1159,7 +1159,7 @@ Definitions : [`Label`](#LINK), [`InsideOutsideState`](#LINK)
 	int AreaEntityId
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`InsideOutsideState`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`InsideOutsideState`](#LINK)**
 ```cpp
 27. SkipIfPlayerInOutsideArea(
 	byte NumberOfSkippedLines
@@ -1169,7 +1169,7 @@ Definitions : [`EventEndType`](#LINK), [`InsideOutsideState`](#LINK)
 	int NumberOfTargetCharacters
 )
 ```
-Definitions : [`InsideOutsideState`](#LINK)
+**Definitions : [`InsideOutsideState`](#LINK)**
 # Control Flow - Object
 ```cpp
 1. WaitForObjectDestroyed(
@@ -1177,7 +1177,7 @@ Definitions : [`InsideOutsideState`](#LINK)
 	int TargetObjectEntityId
 )
 ```
-Definitions : [`DestructionState`](#LINK)
+**Definitions : [`DestructionState`](#LINK)**
 ```cpp
 2. SkipIfObjectDestroyed(
 	byte NumberOfSkippedLines
@@ -1187,7 +1187,7 @@ Definitions : [`DestructionState`](#LINK)
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`DestructionState`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`DestructionState`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 3. EndIfObjectDestroyed(
 	enum <EventEndType> ExecutionEndType
@@ -1197,7 +1197,7 @@ Definitions : [`DestructionState`](#LINK), [`ComparisonType`](#LINK)
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`EventEndType`](#LINK), [`DestructionState`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`EventEndType`](#LINK), [`DestructionState`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 4. GotoIfObjectDestroyed(
 	enum <Label> Label
@@ -1207,7 +1207,7 @@ Definitions : [`EventEndType`](#LINK), [`DestructionState`](#LINK), [`Comparison
 	float NumberOfTargetObjects
 )
 ```
-Definitions : [`Label`](#LINK), [`DestructionState`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`Label`](#LINK), [`DestructionState`](#LINK), [`ComparisonType`](#LINK)**
 # Control Flow - Label
 # System
 ```cpp
@@ -1228,7 +1228,7 @@ Definitions : [`Label`](#LINK), [`DestructionState`](#LINK), [`ComparisonType`](
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 4. ClearCompiledConditionGroupState(
 	byte Dummy
@@ -1258,7 +1258,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <CutscenePlayMode> PlaybackMethod
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 2. PlayCutsceneAndWarpAllPlayers(
 	int CutsceneId
@@ -1268,7 +1268,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	byte BlockId
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 3. PlayCutsceneToPlayer(
 	int CutsceneId
@@ -1276,7 +1276,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	int PlayerEntityId
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 4. PlayCutsceneAndWarpPlayer(
 	int CutsceneId
@@ -1287,7 +1287,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	int PlayerEntityId
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 5. PlayCutsceneAndRotatePlayerAroundVerticalAxis(
 	int CutsceneId
@@ -1299,7 +1299,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	int PlayerEntityId
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 6. PlayCutsceneChangeTimePeriodAndWarpPlayer(
 	int CutsceneId
@@ -1311,7 +1311,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	byte TimePeriodId
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 7. FadeOutAndWarpPlayer(
 	int PointEntityId
@@ -1338,7 +1338,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	int PlayerEntityId
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 10. PlayCutsceneToPlayerAndChangeCurrentMapCeremony(
 	int CutsceneId
@@ -1348,7 +1348,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	int PlayerEntityId
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 11. PlayOngoingCutsceneAndWarpPlayer(
 	int CutsceneId
@@ -1361,7 +1361,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	byte Unknown
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 12. PlayCutsceneAndWarpPlayerUnknown200212(
 	int CutsceneId
@@ -1373,7 +1373,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	int PointEntityId2
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK)**
 ```cpp
 13. PlayCutsceneAndWarpPlayerWithLighting200213(
 	int CutsceneId
@@ -1386,7 +1386,7 @@ Definitions : [`CutscenePlayMode`](#LINK)
 	enum <DisabledEnabled> DesiredState
 )
 ```
-Definitions : [`CutscenePlayMode`](#LINK), [`TimeOfDay`](#LINK), [`DisabledEnabled`](#LINK)
+**Definitions : [`CutscenePlayMode`](#LINK), [`TimeOfDay`](#LINK), [`DisabledEnabled`](#LINK)**
 # Event
 ```cpp
 1. RequestAnimationPlayback(
@@ -1398,21 +1398,21 @@ Definitions : [`CutscenePlayMode`](#LINK), [`TimeOfDay`](#LINK), [`DisabledEnabl
 	float NumberOfTargetEntities
 )
 ```
-Definitions : [`Bool`](#LINK), [`ComparisonType`](#LINK)
+**Definitions : [`Bool`](#LINK), [`ComparisonType`](#LINK)**
 ```cpp
 2. SetEventFlag(
 	int EventFlagId
 	enum <OnOff> FlagState
 )
 ```
-Definitions : [`OnOff`](#LINK)
+**Definitions : [`OnOff`](#LINK)**
 ```cpp
 3. DeActivateGenerator(
 	int EntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 4. AwardItemLot(
 	int ItemLotId
@@ -1435,14 +1435,14 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 7. SetMapVisibility(
 	int EntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 8. SetEventState(
 	int EventId
@@ -1450,7 +1450,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <EventEndType> EventState
 )
 ```
-Definitions : [`EventEndType`](#LINK)
+**Definitions : [`EventEndType`](#LINK)**
 ```cpp
 9. InvertEventFlag(
 	int EventFlagId
@@ -1461,7 +1461,7 @@ Definitions : [`EventEndType`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 11. DisplayBossHealthBar(
 	enum <DisabledEnabled> DisabledEnabled
@@ -1470,7 +1470,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	int NameId
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 12. HandleBossDefeat(
 	int EntityId
@@ -1483,7 +1483,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <BitopType> TypeBitOperation
 )
 ```
-Definitions : [`NavimeshType`](#LINK), [`BitopType`](#LINK)
+**Definitions : [`NavimeshType`](#LINK), [`BitopType`](#LINK)**
 ```cpp
 14. WarpPlayer(
 	byte AreaId
@@ -1508,7 +1508,7 @@ Definitions : [`NavimeshType`](#LINK), [`BitopType`](#LINK)
 	enum <OnOff> FlagState
 )
 ```
-Definitions : [`OnOff`](#LINK)
+**Definitions : [`OnOff`](#LINK)**
 ```cpp
 18. ForceAnimationPlayback(
 	int EntityId
@@ -1520,7 +1520,7 @@ Definitions : [`OnOff`](#LINK)
 	float Unknown
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 19. SetAreaDrawparamBankSlotIndex(
 	short AreaId
@@ -1544,7 +1544,7 @@ Definitions : [`Bool`](#LINK)
 	enum <OnOff> FlagState
 )
 ```
-Definitions : [`OnOff`](#LINK)
+**Definitions : [`OnOff`](#LINK)**
 ```cpp
 23. SetPlayerRespawnPoint(
 	int RespawnPointEntityId
@@ -1557,7 +1557,7 @@ Definitions : [`OnOff`](#LINK)
 	int Number
 )
 ```
-Definitions : [`ItemType`](#LINK)
+**Definitions : [`ItemType`](#LINK)**
 ```cpp
 25. PlaceNpcSummonSign(
 	enum <SummonSignType> SignType
@@ -1567,14 +1567,14 @@ Definitions : [`ItemType`](#LINK)
 	int DismissalEventFlagId
 )
 ```
-Definitions : [`SummonSignType`](#LINK)
+**Definitions : [`SummonSignType`](#LINK)**
 ```cpp
 26. SetVisibilityOfMessage(
 	int MessageEntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 27. Missing(
 	byte Dummy
@@ -1591,13 +1591,13 @@ Definitions : [`DisabledEnabled`](#LINK)
 	sbyte ChangeValue
 )
 ```
-Definitions : [`TendencyType`](#LINK)
+**Definitions : [`TendencyType`](#LINK)**
 ```cpp
 30. DisableVagrantSpawning(
 	enum <Bool> Disabled
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 31. IncrementEventValue(
 	int BaseEventFlagId
@@ -1645,7 +1645,7 @@ Definitions : [`Bool`](#LINK)
 	enum <CalculationType> CalculationType
 )
 ```
-Definitions : [`CalculationType`](#LINK)
+**Definitions : [`CalculationType`](#LINK)**
 ```cpp
 42. StoreItemAmountHeldInEventValue(
 	enum <ItemType> ItemType
@@ -1654,7 +1654,7 @@ Definitions : [`CalculationType`](#LINK)
 	uint NumberOfUsedFlagBits
 )
 ```
-Definitions : [`ItemType`](#LINK)
+**Definitions : [`ItemType`](#LINK)**
 ```cpp
 43. DirectlyGivePlayerItem(
 	enum <ItemType> ItemType
@@ -1663,13 +1663,13 @@ Definitions : [`ItemType`](#LINK)
 	uint NumberOfUsedFlagBits
 )
 ```
-Definitions : [`ItemType`](#LINK)
+**Definitions : [`ItemType`](#LINK)**
 ```cpp
 44. ToggleDirectionDisplay(
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 45. SetMapHitgridCorrespondence(
 	int HitEntityId
@@ -1679,14 +1679,14 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <AddDelete> Process
 )
 ```
-Definitions : [`AddDelete`](#LINK)
+**Definitions : [`AddDelete`](#LINK)**
 ```cpp
 46. SetMapContentImageDisplay(
 	short ContentImagePartId
 	enum <DisplayState> State
 )
 ```
-Definitions : [`DisplayState`](#LINK)
+**Definitions : [`DisplayState`](#LINK)**
 ```cpp
 47. SetMapBoundariesDisplay(
 	short Hierarchy
@@ -1695,7 +1695,7 @@ Definitions : [`DisplayState`](#LINK)
 	enum <DisplayState> State
 )
 ```
-Definitions : [`DisplayState`](#LINK)
+**Definitions : [`DisplayState`](#LINK)**
 ```cpp
 48. SetAreaWind(
 	int AreaEntityId
@@ -1704,7 +1704,7 @@ Definitions : [`DisplayState`](#LINK)
 	int WindParameterId
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 49. WarpPlayerToRespawnPoint(
 	int RespawnPointParameterId
@@ -1724,7 +1724,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	int DismissalEventFlagId
 )
 ```
-Definitions : [`SingleplayerSummonSignType`](#LINK)
+**Definitions : [`SingleplayerSummonSignType`](#LINK)**
 ```cpp
 52. InitializeWarpObject(
 	int WarpObjectEntityId
@@ -1765,7 +1765,7 @@ Definitions : [`SingleplayerSummonSignType`](#LINK)
 	enum <OnOff> FlagState
 )
 ```
-Definitions : [`OnOff`](#LINK)
+**Definitions : [`OnOff`](#LINK)**
 ```cpp
 59. BatchSetNetworkConnectedEventFlags(
 	int EventFlagIdStart
@@ -1773,7 +1773,7 @@ Definitions : [`OnOff`](#LINK)
 	enum <OnOff> FlagState
 )
 ```
-Definitions : [`OnOff`](#LINK)
+**Definitions : [`OnOff`](#LINK)**
 ```cpp
 60. SetOmissionModeCounts(
 	int Level1Count
@@ -1789,7 +1789,7 @@ Definitions : [`OnOff`](#LINK)
 	int CrowDialogueResponseEventFlagId
 )
 ```
-Definitions : [`ItemType`](#LINK)
+**Definitions : [`ItemType`](#LINK)**
 ```cpp
 63. InitializeCrowTradeArea(
 	int AreaEntityId
@@ -1800,13 +1800,13 @@ Definitions : [`ItemType`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 65. HideHud(
 	enum <Bool> ShouldBeHidden
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 66. SetBonfireWarpingState(
 	int BonfireEntityId
@@ -1814,7 +1814,7 @@ Definitions : [`Bool`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 67. SetAutogeneratedEventSpecificEventFlag1Unknown200373(
 	byte Unknown
@@ -1827,7 +1827,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <TextBannerType> BannerType
 )
 ```
-Definitions : [`TextBannerType`](#LINK)
+**Definitions : [`TextBannerType`](#LINK)**
 ```cpp
 69. SetAutogeneratedEventSpecificEventFlag2Unknown200375(
 	byte Unknown
@@ -1839,7 +1839,7 @@ Definitions : [`TextBannerType`](#LINK)
 	enum <Bool> ShouldBeDisabled
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 71. AwardGestureItem(
 	ushort GestureIndex
@@ -1847,7 +1847,7 @@ Definitions : [`Bool`](#LINK)
 	int ItemId
 )
 ```
-Definitions : [`ItemType`](#LINK)
+**Definitions : [`ItemType`](#LINK)**
 ```cpp
 72. SendNpcSummonHome(
 	int SummonEntityId
@@ -1869,21 +1869,21 @@ Definitions : [`ItemType`](#LINK)
 	float Unknown
 )
 ```
-Definitions : [`TimeOfDay`](#LINK)
+**Definitions : [`TimeOfDay`](#LINK)**
 ```cpp
 76. SetMenuFade(
 	enum <FadeType> Fade
 	float FadeTimeS
 )
 ```
-Definitions : [`FadeType`](#LINK)
+**Definitions : [`FadeType`](#LINK)**
 ```cpp
 77. ForcePlayerArmorEquip(
 	enum <ArmorType> ArmorType
 	int ArmorItemId
 )
 ```
-Definitions : [`ArmorType`](#LINK)
+**Definitions : [`ArmorType`](#LINK)**
 ```cpp
 78. AddResurrectionNodes(
 	byte AmountOfNodes
@@ -1897,7 +1897,7 @@ Definitions : [`ArmorType`](#LINK)
 	int NameId
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 81. SetAreaGparamSubId(
 	uint AreaId
@@ -1921,7 +1921,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DesiredState
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 85. WarpPlayerNew(
 	byte AreaId
@@ -1936,14 +1936,14 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 2. SetCharacterTeamType(
 	int EntityId
 	enum <TeamType> TeamType
 )
 ```
-Definitions : [`TeamType`](#LINK)
+**Definitions : [`TeamType`](#LINK)**
 ```cpp
 3. CharacterWarpRequest(
 	int EntityId
@@ -1952,21 +1952,21 @@ Definitions : [`TeamType`](#LINK)
 	int DummypolyId
 )
 ```
-Definitions : [`TargetEntityType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK)**
 ```cpp
 4. ForceCharacterDeath(
 	int EntityId
 	enum <Bool> ShouldReceiveSouls
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 5. ChangeCharacterEnableState(
 	int EntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 6. EzstateInstructionRequest(
 	int EntityId
@@ -2001,7 +2001,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 11. SetCharacterEventTarget(
 	int EntityId
@@ -2014,7 +2014,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 13. SetCharacterHome(
 	int EntityId
@@ -2029,14 +2029,14 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <Bool> ShouldWaitForCompletion
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 15. SetCharacterInvincibility(
 	int EntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 16. ClearCharactersAiTarget(
 	int EntityId
@@ -2085,7 +2085,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <Bool> StartInStoppedState
 )
 ```
-Definitions : [`NpcPartType`](#LINK), [`Bool`](#LINK)
+**Definitions : [`NpcPartType`](#LINK), [`Bool`](#LINK)**
 ```cpp
 23. SetNpcPartHp(
 	int EntityId
@@ -2094,7 +2094,7 @@ Definitions : [`NpcPartType`](#LINK), [`Bool`](#LINK)
 	enum <Bool> ShouldAllowHpAboveMaxHp
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 24. SetNpcPartSeAndSfx(
 	int EntityId
@@ -2117,7 +2117,7 @@ Definitions : [`Bool`](#LINK)
 	enum <OnOffChange> SwitchType
 )
 ```
-Definitions : [`OnOffChange`](#LINK)
+**Definitions : [`OnOffChange`](#LINK)**
 ```cpp
 27. ChangeCharacterHitmask(
 	int EntityId
@@ -2125,35 +2125,35 @@ Definitions : [`OnOffChange`](#LINK)
 	enum <OnOffChange> SwitchType
 )
 ```
-Definitions : [`OnOffChange`](#LINK)
+**Definitions : [`OnOffChange`](#LINK)**
 ```cpp
 28. SetNetworkUpdateAuthority(
 	int EntityId
 	enum <AuthorityLevel> AuthorityLevel
 )
 ```
-Definitions : [`AuthorityLevel`](#LINK)
+**Definitions : [`AuthorityLevel`](#LINK)**
 ```cpp
 29. SetCharacterBackreadState(
 	int EntityId
 	enum <Bool> Removed
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 30. SetCharacterHpBarDisplay(
 	int EntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 31. SetCharacterMaphit(
 	int EntityId
 	enum <Bool> Disabled
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 32. RequestCharacterAiCommandEventValue(
 	int EntityId
@@ -2176,14 +2176,14 @@ Definitions : [`Bool`](#LINK)
 	enum <CharacterUpdateFrequency> UpdateFrequency
 )
 ```
-Definitions : [`Bool`](#LINK), [`CharacterUpdateFrequency`](#LINK)
+**Definitions : [`Bool`](#LINK), [`CharacterUpdateFrequency`](#LINK)**
 ```cpp
 35. SetCharacterDefaultBackreadState(
 	int EntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 36. HellkiteBreathControl(
 	int CharacterEntityId
@@ -2207,7 +2207,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 40. WarpCharacterAndSetFloor(
 	int EntityId
@@ -2217,7 +2217,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	int WarpDestinationHitEntityId
 )
 ```
-Definitions : [`TargetEntityType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK)**
 ```cpp
 41. IssueShortWarpRequest(
 	int EntityId
@@ -2226,7 +2226,7 @@ Definitions : [`TargetEntityType`](#LINK)
 	int DummypolyId
 )
 ```
-Definitions : [`TargetEntityType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK)**
 ```cpp
 42. WarpCharacterAndCopyFloor(
 	int EntityId
@@ -2236,21 +2236,21 @@ Definitions : [`TargetEntityType`](#LINK)
 	int EntityIdToCopyFloorFrom
 )
 ```
-Definitions : [`TargetEntityType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK)**
 ```cpp
 43. RequestCharacterAnimationReset(
 	int EntityId
 	enum <Interpolation> InterpolationMethod
 )
 ```
-Definitions : [`Interpolation`](#LINK)
+**Definitions : [`Interpolation`](#LINK)**
 ```cpp
 44. ChangeCharacterTeamTypeAndForceExitSpecialAnimations(
 	int EntityId
 	enum <TeamType> TeamType
 )
 ```
-Definitions : [`TeamType`](#LINK)
+**Definitions : [`TeamType`](#LINK)**
 ```cpp
 45. RegisterNpcHumanityEventValue(
 	int NpcEntityId
@@ -2282,7 +2282,7 @@ Definitions : [`TeamType`](#LINK)
 	enum <DisabledEnabled> DesiredState
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 51. TestRequestRagdollRestraint(
 	int EntityIdRecipientSide
@@ -2309,7 +2309,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 55. SetCharacterTalkRange(
 	int EntityId
@@ -2327,14 +2327,14 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 58. Unknown200459(
 	int EntityId
 	enum <DisabledEnabled> DisabledEnabled
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 59. SetCharacterRemainingYoelLevels(
 	byte LevelCount
@@ -2352,7 +2352,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <ProstheticType> PartDamagingProsthetic
 )
 ```
-Definitions : [`ProstheticType`](#LINK)
+**Definitions : [`ProstheticType`](#LINK)**
 ```cpp
 62. WarpPlayerWithinAreaSettingCameraOrientation(
 	int CharacterEntityId
@@ -2362,7 +2362,7 @@ Definitions : [`ProstheticType`](#LINK)
 	sbyte Unknown
 )
 ```
-Definitions : [`TargetEntityType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK)**
 ```cpp
 63. ForceUseObjact(
 	int CharacterEntityId
@@ -2383,7 +2383,7 @@ Definitions : [`TargetEntityType`](#LINK)
 	enum <DisabledEnabled> DesiredState
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 66. Unknown200468(
 	int Unknown
@@ -2407,14 +2407,14 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 4. SetObjectTreasureState(
 	int TargetObjectEntityId
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 5. InitializeObjact(
 	int EntityId
@@ -2429,7 +2429,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 7. ReproduceObjectAnimation(
 	int TargetObjectEntityId
@@ -2454,7 +2454,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	float RepetitionTimeS
 )
 ```
-Definitions : [`DamageTargetType`](#LINK)
+**Definitions : [`DamageTargetType`](#LINK)**
 ```cpp
 10. RegisterStatue(
 	int EntityId
@@ -2463,7 +2463,7 @@ Definitions : [`DamageTargetType`](#LINK)
 	enum <StatueType> StatueType
 )
 ```
-Definitions : [`StatueType`](#LINK)
+**Definitions : [`StatueType`](#LINK)**
 ```cpp
 11. WarpObjectToCharacter(
 	int EntityId
@@ -2482,7 +2482,7 @@ Definitions : [`StatueType`](#LINK)
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 14. DeActivateObjactAssignIdx(
 	int EntityId
@@ -2491,7 +2491,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 15. RerollObjectTreasure(
 	int TargetObjectEntityId
@@ -2511,7 +2511,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DesiredState
 )
 ```
-Definitions : [`ObjectInteractionType`](#LINK), [`DisabledEnabled`](#LINK)
+**Definitions : [`ObjectInteractionType`](#LINK), [`DisabledEnabled`](#LINK)**
 # SFX
 ```cpp
 1. DeleteMapSfx(
@@ -2519,7 +2519,7 @@ Definitions : [`ObjectInteractionType`](#LINK), [`DisabledEnabled`](#LINK)
 	enum <Bool> OnlyDeleteRoot
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 2. SpawnMapSfx(
 	int EntityId
@@ -2533,7 +2533,7 @@ Definitions : [`Bool`](#LINK)
 	int SfxId
 )
 ```
-Definitions : [`TargetEntityType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK)**
 ```cpp
 4. CreateObjectFollowingSfx(
 	int ObjectEntityId
@@ -2547,7 +2547,7 @@ Definitions : [`TargetEntityType`](#LINK)
 	enum <Bool> ShouldDeleteRoot
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 # Message
 ```cpp
 1. DisplayGenericDialog(
@@ -2558,20 +2558,20 @@ Definitions : [`Bool`](#LINK)
 	float DisplayDistance
 )
 ```
-Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)
+**Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)**
 ```cpp
 2. DisplayBanner(
 	enum <TextBannerType> BannerType
 )
 ```
-Definitions : [`TextBannerType`](#LINK)
+**Definitions : [`TextBannerType`](#LINK)**
 ```cpp
 3. DisplayStatusMessage(
 	int MessageId
 	enum <DisabledEnabled> PadState
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 4. DisplayMessage(
 	int MessageId
@@ -2615,7 +2615,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	int CancelResponseEventFlagId
 )
 ```
-Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)
+**Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)**
 ```cpp
 11. DisplayAreaWelcomeMessage(
 	int AreaNameMessageId
@@ -2631,7 +2631,7 @@ Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)
 	int CancelResponseEventFlagId
 )
 ```
-Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)
+**Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)**
 ```cpp
 13. ShowHintBox(
 	int HintBoxId
@@ -2681,7 +2681,7 @@ Definitions : [`PromptType`](#LINK), [`NumberOfOptions`](#LINK)
 	float DecayEndDistance
 )
 ```
-Definitions : [`TargetEntityType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK)**
 ```cpp
 3. SetLockcamSlotNumber(
 	byte AreaId
@@ -2770,7 +2770,7 @@ Definitions : [`TargetEntityType`](#LINK)
 	int SoundId
 )
 ```
-Definitions : [`OnOff`](#LINK), [`SoundType`](#LINK)
+**Definitions : [`OnOff`](#LINK), [`SoundType`](#LINK)**
 ```cpp
 2. PlaySe(
 	int EntityId
@@ -2778,28 +2778,28 @@ Definitions : [`OnOff`](#LINK), [`SoundType`](#LINK)
 	int SoundId
 )
 ```
-Definitions : [`SoundType`](#LINK)
+**Definitions : [`SoundType`](#LINK)**
 ```cpp
 3. SetMapSoundState(
 	int EntityId
 	enum <DisabledEnabled> EnableDisable
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 4. EnableBossMapSound(
 	int EntityId
 	enum <DisabledEnabled> EnableDisable
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 5. NotifySoundDampeningOfDoorEvent(
 	int EntityId
 	enum <DoorState> DoorState
 )
 ```
-Definitions : [`DoorState`](#LINK)
+**Definitions : [`DoorState`](#LINK)**
 ```cpp
 6. EnableMapSoundWithFade(
 	int EntityId
@@ -2807,7 +2807,7 @@ Definitions : [`DoorState`](#LINK)
 	float FadeTime
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 7. Unknown201007(
 	int EntityId
@@ -2820,7 +2820,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <Bool> Unknown
 )
 ```
-Definitions : [`Bool`](#LINK)
+**Definitions : [`Bool`](#LINK)**
 ```cpp
 9. SetMapSoundFadeOutTime(
 	float TimeS
@@ -2833,28 +2833,28 @@ Definitions : [`Bool`](#LINK)
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 2. ActivateHitBackreadMask(
 	int HitEntityId
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 3. ActivateHitres(
 	int HitEntityId
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 4. ActivateHitAndCreateNavimesh(
 	int HitEntityId
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 5. ActivateWallHug(
 	int HitEntityId
@@ -2868,7 +2868,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> DesiredState
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 # Map
 ```cpp
 1. ActivateMapPart(
@@ -2876,13 +2876,13 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 2. SetAreaWelcomeMessageState(
 	enum <DisabledEnabled> State
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 # PlayLog
 ```cpp
 1. CreatePlaylog(
@@ -2896,7 +2896,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <DisabledEnabled> Overwrite
 )
 ```
-Definitions : [`DisabledEnabled`](#LINK)
+**Definitions : [`DisabledEnabled`](#LINK)**
 ```cpp
 3. EndTimeMeasurement(
 	uint MeasurementId
@@ -2909,7 +2909,7 @@ Definitions : [`DisabledEnabled`](#LINK)
 	enum <PlaylogMultiplayerType> OutputMultiplayerStatus
 )
 ```
-Definitions : [`PlayerPlaylogParameter`](#LINK), [`PlaylogMultiplayerType`](#LINK)
+**Definitions : [`PlayerPlaylogParameter`](#LINK), [`PlaylogMultiplayerType`](#LINK)**
 # Project
 ```cpp
 1. IfCharacterDeath(
@@ -2957,7 +2957,7 @@ Definitions : [`PlayerPlaylogParameter`](#LINK), [`PlaylogMultiplayerType`](#LIN
 	int ItemId
 )
 ```
-Definitions : [`ItemType`](#LINK)
+**Definitions : [`ItemType`](#LINK)**
 ```cpp
 9. IfActionButton(
 	enum <TargetEntityType> TargetEntityType
@@ -2970,14 +2970,14 @@ Definitions : [`ItemType`](#LINK)
 	int EventFlagId
 )
 ```
-Definitions : [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)
+**Definitions : [`TargetEntityType`](#LINK), [`ReactionType`](#LINK)**
 ```cpp
 10. MakeSystemCall(
 	enum <CallType> Type
 	int EventId
 )
 ```
-Definitions : [`CallType`](#LINK)
+**Definitions : [`CallType`](#LINK)**
 ```cpp
 11. IfCharacterHp(
 	int EntityId
@@ -2990,4 +2990,4 @@ Definitions : [`CallType`](#LINK)
 	enum <TargetType> TargetType
 )
 ```
-Definitions : [`TargetType`](#LINK)
+**Definitions : [`TargetType`](#LINK)**
