@@ -63,7 +63,7 @@ This parameter defines all aspects of a particular attack. This includes hitboxe
 |hit1_Priority|u8|0||
 |hit2_Priority|u8|0||
 |hit3_Priority|u8|0||
-|damageLevel|u8|0-10|`0`: Not used for most hitboxes, but is used for mikiri hitboxes and other misc hitboxes. <br>`1`: Extremely low hitstun. (Isshin Ashina's One Mind invisible slashes).<br>`2`: Most common level. Low hitstun.<br>`3`: Medium hitstun...?<br>`4`: Medium hitstun, sends Sekiro flying backgrounds if unblocked.<br>`5`: ???<br>`6`: High hitstun, pancakes Sekiro into the ground.<br>`7`: ???<br>`8`: No interruption for Sekiro. (Guardian Ape scream).<br>`9`: High hitstun, sends Sekiro into the air dramatically.<br>`10`: Extreme hitstun, creates the "katana drag" animation on Sekiro.|
+|damageLevel|u8|0-10|`0`: Not used for most hitboxes, but is used for mikiri hitboxes and other misc hitboxes. <br>`1`: Extremely low hitstun. (Isshin Ashina's One Mind invisible slashes).<br>`2`: Most common level. Low hitstun.<br>`3`: Medium hitstun...?<br>`4`: Medium hitstun, sends Sekiro flying backwards if unblocked.<br>`5`: ???<br>`6`: High hitstun, pancakes Sekiro into the ground.<br>`7`: ???<br>`8`: No interruption for Sekiro. (Guardian Ape scream).<br>`9`: High hitstun, sends Sekiro into the air dramatically.<br>`10`: Extreme hitstun, creates the "katana drag" animation on Sekiro.|
 |mapHitType1|u8|0||
 |GuardCutCancelRate|u8|0||
 |AtkAttribute|s8|4||
