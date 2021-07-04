@@ -63,17 +63,7 @@ This parameter defines all aspects of a particular attack. This includes hitboxe
 |hit1_Priority|u8|0||
 |hit2_Priority|u8|0||
 |hit3_Priority|u8|0||
-|damageLevel|u8|0-10|0- Not used for most hitboxes, but is used for mikiri hitboxes and other misc hitboxes<hr>
-<hr>1- Extremely low hitstun. (Isshin Ashina's One Mind invisible slashes).
-<hr>2- Most common level. Low hitstun.
-<hr>3- Medium hitstun?..
-<hr>4- Medium hitstun, sends sekiro flying backgrounds if unblocked.
-<hr>5- ???
-<hr>6- High hitstun, pancakes Sekiro into the ground.
-<hr>7- ???
-<hr>8- No interruption for Sekiro. (Guardian Ape scream).
-<hr>9- High hitstun, sends Sekiro into the air dramatically.
-<hr>10- Extreme hitstun, creates the "katana drag" animation on Sekiro.|
+|damageLevel|u8|0-10||
 |mapHitType1|u8|0||
 |GuardCutCancelRate|u8|0||
 |AtkAttribute|s8|4||
