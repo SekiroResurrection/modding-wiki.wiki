@@ -2,10 +2,6 @@
 * [**Setup**](#setup)
 * [**Getting started**](#getting-started)
 * [**Accessing files**](#accessing-files)
-  * [**`.anibnd`**](#anibnd-animation-files)
-  * [**`.behbnd`**](#behbnd-behavior-files)
-  * [**`.chrbnd`**](#chrbnd-character-files)
-  * [**`.texbnd`**](#texbnd-texture-files)
 * [**Character IDs**](#character-ids)
 
 # Setup
@@ -36,40 +32,58 @@ Characters can and often will share a single animation file, but contain differe
 Use `Yabber` — not `Yabber.DCX` — to decompress the `.dcx` files. This will create a new folder of the decompressed file, containing more files.
 
 ***
+<details><summary>
+<b><code>anibnd</code> : Animation files</b>
+</summary>
+ 
 
-### `anibnd`: Animation files
-
-**To learn more about animations, visit the [Animations page](#todo)**.
+**To learn more about animations, visit the [[Animations]] page**.
 
 ![Image of ANIBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/anibnd_yabber.png)
 
 *Currently, `.hkx` files cannot be edited using existing tools, as they do not support Sekiro's Havok version.*
 
+</details>
+
 ***
 
-### `behbnd`: Behavior files
+<details><summary>
+<b><code>behbnd</code> : Behavior files</b>
+</summary>
+ 
 
 ![Image of BEHBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/behbnd_yabber.png)
 
 *Currently, `.hkx` files cannot be edited using existing tools, as they do not support Sekiro's Havok version.*
+</details>
 
 ***
 
-### `chrbnd`: Character models
+<details><summary>
+<b><code>chrbnd</code> : Character files</b>
+</summary>
+ 
 
 ![Image of CHRBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/chrbnd_yabber.png)
 
 *Currently, `.hkx` files cannot be edited using existing tools, as they do not support Sekiro's Havok version.*
+</details>
 
 ***
 
-### `texbnd`: Texture files
+<details><summary>
+<b><code>texbnd</code> : Texture files</b>
+</summary>
+ 
 
 ![Image of TEXBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/texbnd_yabber.png)
 
 Note: `.tpf` files can be decompressed with Yabber as well, resulting in a folder containing `.dds` texture files that are editable.
 
+</details>
+
 ***
+<br>
 
 # Character IDs
 
