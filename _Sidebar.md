@@ -4,6 +4,7 @@
   * **[[Parameters]]**
   * **[[Characters]]**
     * **[[Animations]]**
+      * **[[PC Animations]]**
   * **[[Models]]**
   * **[[Events]]**
     * **[[Function Definitions]]**
