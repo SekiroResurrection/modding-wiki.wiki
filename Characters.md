@@ -52,6 +52,8 @@ Use `Yabber` — not `Yabber.DCX` — to decompress the `.dcx` files. This will 
 </summary>
  
 
+These contain information about the animation data in Sekiro's `.anibnd` files of Sekiro's characters.
+
 ![Image of BEHBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/behbnd_yabber.png)
 
 *Currently, `.hkx` files cannot be edited using existing tools, as they do not support Sekiro's Havok version.*
@@ -64,6 +66,8 @@ Use `Yabber` — not `Yabber.DCX` — to decompress the `.dcx` files. This will 
 </summary>
  
 
+These contain models — in the form of `.FLVER` files — for all of Sekiro's characters.
+
 ![Image of CHRBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/chrbnd_yabber.png)
 
 *Currently, `.hkx` files cannot be edited using existing tools, as they do not support Sekiro's Havok version.*
@@ -75,6 +79,8 @@ Use `Yabber` — not `Yabber.DCX` — to decompress the `.dcx` files. This will 
 <b><code>texbnd</code> : Texture files</b>
 </summary>
  
+
+These contain the textures used for all the models found in the `.FLVER` files of Sekiro's characters.
 
 ![Image of TEXBND files in Sekiro's CHR folder](https://raw.githubusercontent.com/SekiroResurrection/modding-wiki/main/Assets/Documentation/Characters/texbnd_yabber.png)
 
