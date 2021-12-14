@@ -4,6 +4,7 @@
 * [**Getting started**](#getting-started)
 * [**Opening and viewing animations**](#opening-and-viewing-animations)
   * [**Downgrading character animations**](#downgrading-character-animations)
+    * [⬇️ **Download all**](https://drive.google.com/file/d/1B2AnA4vaWhQS9_q_kFYC2CJwTBtTrAaW/view) — *downgraded by **sauce***
   * [**Downgrading main character animations**](#downgrading-main-character-animations)
     * *View all **[[PC Animations]]***
 * [**TAEs**](#taes)
