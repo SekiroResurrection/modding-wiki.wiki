@@ -33,10 +33,9 @@ These files can be opened, and edited, using Yapped. Yapped will automatically l
 | :------- | :---------- |
 |**[[ActionButtonParam]]**|Prompts & dialogs|
 |**[[ActionGuideParam]]**|Contextual prompts, like hanging from ledges & resurrecting|
-|**[[ActionUnlockParam]]**|Debugging actions|
+|**ActionUnlockParam**|Debugging actions|
 |**[[AiSoundParam]]**|How AI reacts to sound|
-|**[[AtkParam_Npc]]**|Attack definitions for NPCs|
-|**[[AtkParam_Pc]]**|Attack definitions for the PC|
+|**[[AtkParams]]**|Attack definitions for NPCs and the player character|
 
 # B
 
