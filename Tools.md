@@ -41,7 +41,17 @@ Character animation viewer and TAE editor. Used to edit animation events and pro
 
 ➡ [**Download**](https://github.com/Meowmaritus/DSAnimStudio/releases)
 
+⚠️ **Important:** You must replace the `TAE.Template.SDT.xml` file in `DSAnimStudio > res` folder with the one below:
+
+➡ [**Newer TAE template**](https://github.com/Meowmaritus/DSAnimStudio/blob/master/DSAnimStudio/Res/TAE.Template.SDT.xml) | This fixes an unavoidable bug that causes all VFX blocks in the TAE editor to break when in-game.
+
 ---
+
+# LUA Decompiler
+
+Decompiles enemy AI so that it can be edited.
+
+➡ [**Download**](https://github.com/SekiroResurrection/modding-wiki/files/9492077/DSLuaDecompiler.zip)
 
 # DSMapStudio
 
