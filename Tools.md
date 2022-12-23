@@ -43,7 +43,7 @@ Character animation viewer and TAE editor. Used to edit animation events and pro
 
 ⚠️ **Important:** You must replace the `TAE.Template.SDT.xml` file in `DSAnimStudio > res` folder with the one below:
 
-➡ [**Newer TAE template**](https://github.com/Meowmaritus/DSAnimStudio/blob/master/DSAnimStudio/Res/TAE.Template.SDT.xml) | This fixes an unavoidable bug that causes all VFX blocks in the TAE editor to break when in-game.
+➡ [**Newer TAE template**](https://github.com/Meowmaritus/DSAnimStudio/blob/master/DSAnimStudioNETCore/Res/TAE.Template.SDT.xml) | This fixes an unavoidable bug that causes all VFX blocks in the TAE editor to break when in-game.
 
 ---
 
